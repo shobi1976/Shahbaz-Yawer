@@ -549,7 +549,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               </h1>
 
               <p className="text-xs sm:text-base font-medium leading-relaxed text-slate-200 font-['Outfit'] mt-1 sm:mt-2.5">
-                A five-player, 3D Ludo-style strategy game played with two dice. Get all four of your tokens onto your coloured home path before anyone else does.
+                Two fast 3D Ludo-style strategy games—5-Way (5 players) and 4-Way (4 players, plus a built-in 2-Way option)—played with two dice. Get all four tokens onto your coloured home path before anyone else does.
               </p>
 
               <p className="text-[9px] sm:text-xs uppercase tracking-[0.15em] sm:tracking-[0.2em] text-slate-300 font-mono font-bold flex items-center justify-center gap-1.5 mt-1 sm:mt-2">

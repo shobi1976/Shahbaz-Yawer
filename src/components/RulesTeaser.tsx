@@ -36,7 +36,7 @@ export const RulesTeaser: React.FC = () => {
             </p>
 
             <p className="text-slate-300 text-sm sm:text-base mt-2 leading-relaxed font-['Outfit'] font-medium">
-              Ludo Dethroned 5 Way & 4 Way Two Dice is governed by 12 canonical rules confirmed by the game's creator. Master the 5 Way & 4 Way board, dual-dice split movement, Lucky 7 boosts, pairs, and compulsory missed capture penalties.
+              Both games—5-Way and 4-Way (with 2-Way Green vs Blue/Cyan)—share 12 canonical rules: Double-Tap Combined Sprint &amp; 3-case Full-Roll Guard, Start &amp; Star safe squares, Stack shields (myCount &gt;= otherCount), 5-Way sequential compulsory captures (plus mid-turn unlocks), &quot;Gul or Pass?&quot;, Lucky 7, and 4-roll cooldown Lucky Wish.
             </p>
 
             {/* Quick Rule Highlights — Colorless Midnight Black Glass at Rest, Dark Neon on Hover */}

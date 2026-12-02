@@ -101,7 +101,7 @@ export const HEADER_CARDS_DATA: readonly HeaderCardItem[] = [
     to: '/global-compendium',
     hex: '#00a6ff',
     imageSrc: globalCompendiumImg,
-    imageAlt: 'Global Compendium Multilingual Translations in 15 World Languages',
+    imageAlt: 'Global Compendium Multilingual Translations in 20 World Languages',
     themeKey: 'global-compendium',
     icon: <Globe className="w-4 h-4" />,
   },

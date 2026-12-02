@@ -46,6 +46,15 @@ const Play4WayPage = lazy(() =>
 const Play5WayPage = lazy(() =>
   import('./pages/GameArenaPage').then((m) => ({ default: m.Play5WayPage }))
 );
+const NotFoundPage = lazy(() =>
+  import('./pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage }))
+);
+const ParcheesiGuidePage = lazy(() =>
+  import('./pages/ParcheesiGuidePage').then((m) => ({ default: m.ParcheesiGuidePage }))
+);
+const ParchisGuidePage = lazy(() =>
+  import('./pages/ParchisGuidePage').then((m) => ({ default: m.ParchisGuidePage }))
+);
 
 // Lazy-load popup modals so they are only downloaded when opened
 const RuleModal = lazy(() =>
@@ -290,23 +299,14 @@ function AppContent() {
           />
           <Route path="/strategies" element={<StrategiesPage />} />
           <Route path="/global-compendium" element={<GlobalCompendiumPage />} />
+          <Route path="/global-compendium/:lang" element={<GlobalCompendiumPage />} />
           <Route path="/faq" element={<FaqPage />} />
+          <Route path="/parcheesi-2-dice-rules" element={<ParcheesiGuidePage />} />
+          <Route path="/parchis-online-dos-dados" element={<ParchisGuidePage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/privacy" element={<PrivacyPage />} />
-          <Route
-            path="*"
-            element={
-              <HomePage
-                bgMode={bgMode}
-                hoveredRuleColor={hoveredRuleColor}
-                onHoverRule={setHoveredRuleColor}
-                onSelectRule={setSelectedRule}
-                onExitClick={handleExitClick}
-                onRuleJump={handleRuleJump}
-              />
-            }
-          />
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </Suspense>
 

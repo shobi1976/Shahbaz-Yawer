@@ -145,7 +145,7 @@ export const RuleModal: React.FC<RuleModalProps> = ({ rule, onClose }) => {
           {rule.id === 9 && (
             <div className="space-y-3">
               <p className="text-xs text-slate-300 font-mono font-bold">
-                DEMO SIMULATION: When none of your tokens are on the open track, rolling a total of 7 counts as 6+6 and gives an extra turn.
+                DEMO SIMULATION: Triggers ONLY when 0 tokens are on the open track AND at least 1 token is in base (1+6, 2+5, 3+4 → 6+6 + Extra Turn).
               </p>
               <button
                 onClick={handleTestLucky7}
@@ -223,17 +223,24 @@ export const RuleModal: React.FC<RuleModalProps> = ({ rule, onClose }) => {
           )}
 
           {rule.id === 11 && (
-            <div className="flex items-center gap-4">
-              <button
-                onClick={handleStartTimer}
-                disabled={testClockRunning}
-                className="px-4 py-2 rounded-xl bg-[#0297DE] hover:bg-[#0284c7] text-white font-mono font-black text-xs flex items-center gap-1.5 cursor-pointer shadow-sm"
-              >
-                <Clock className="w-3.5 h-3.5" /> Start Timer Demo (15s)
-              </button>
-              <div className="font-mono text-sm font-black text-[#0297DE]">
-                Remaining: <span className={testSeconds <= 5 ? 'text-[#FC734D] font-extrabold' : ''}>{testSeconds}s</span>
+            <div className="space-y-2.5">
+              <div className="flex flex-wrap items-center gap-4">
+                <button
+                  onClick={handleStartTimer}
+                  disabled={testClockRunning}
+                  className="px-4 py-2 rounded-xl bg-[#0297DE] hover:bg-[#0284c7] text-white font-mono font-black text-xs flex items-center gap-1.5 cursor-pointer shadow-sm"
+                >
+                  <Clock className="w-3.5 h-3.5" /> Start Timer Demo (15s)
+                </button>
+                <div className="font-mono text-sm font-black text-[#0297DE]">
+                  Remaining: <span className={testSeconds <= 5 ? 'text-[#FC734D] font-extrabold' : ''}>{testSeconds}s</span>
+                </div>
               </div>
+              {testSeconds === 0 && !testClockRunning && (
+                <div className="text-xs font-mono font-bold text-[#38bdf8] p-2.5 rounded-lg bg-[#02070A]/85 border border-[#0297DE]/70">
+                  ⏱ Timer hit 0s — Auto-Play executes legal moves automatically (and auto-PASSes any open &quot;Gul or Pass?&quot; prompt)!
+                </div>
+              )}
             </div>
           )}
 

@@ -2,6 +2,8 @@ import React from 'react';
 import { Sparkles, Target } from 'lucide-react';
 import { SEO } from '../components/SEO';
 import { RelatedPages } from '../components/RelatedPages';
+import { VideoGuideCard } from '../components/VideoGuideCard';
+import { VIDEO_GUIDES } from '../data/videoGuides';
 import { CANONICAL_STRATEGIES, CAPTAIN_STRATEGY_SECTION } from '../data/canonicalContent';
 
 export const StrategiesPage: React.FC = () => {
@@ -35,6 +37,9 @@ export const StrategiesPage: React.FC = () => {
           </p>
         </div>
       </div>
+
+      {/* Strategy Video Showcase / YouTube Slot */}
+      <VideoGuideCard entry={VIDEO_GUIDES.strategies} />
 
       {/* Strategy Grid (Midnight Black Frosted Glass) */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-8">

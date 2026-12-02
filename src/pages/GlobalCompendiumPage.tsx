@@ -1,8 +1,11 @@
-import React, { useState } from 'react';
-import { Globe, Flame, Sparkles, ShieldAlert, Scale, HelpCircle, ChevronDown, BookOpen } from 'lucide-react';
+import React, { useState, useRef, useEffect } from 'react';
+import { Link, useParams } from 'react-router-dom';
+import { Globe, Flame, Sparkles, ShieldAlert, Scale, HelpCircle, ChevronDown, BookOpen, Crown } from 'lucide-react';
 import { SEO } from '../components/SEO';
 import { RelatedPages } from '../components/RelatedPages';
-import { TOP_15_LANGUAGES, ESSAY_TRANSLATIONS, LanguageOption } from '../data/essayTranslations';
+import { WORLD_20_LANGUAGES, ESSAY_TRANSLATIONS, LanguageOption } from '../data/essayTranslations';
+import { getCompendiumLocaleMeta } from '../data/compendiumLocaleMeta';
+import { NotFoundPage } from './NotFoundPage';
 import { sound } from '../utils/audio';
 
 const RULE_ACCENTS = [
@@ -16,21 +19,32 @@ const RULE_ACCENTS = [
   '#fb7185',
   '#0297DE',
   '#FC734D',
+  '#38bdf8',
+  '#ff8c6b',
 ];
 
 export const GlobalCompendiumPage: React.FC = () => {
-  const [selectedLang, setSelectedLang] = useState<string>('en');
+  const { lang: langParam } = useParams<{ lang?: string }>();
   const [openFaq, setOpenFaq] = useState<number | null>(0);
+  const didMountRef = useRef(false);
 
+  const normalizedParam = langParam?.toLowerCase().trim();
+  const localeMeta = getCompendiumLocaleMeta(normalizedParam || 'en');
+
+  useEffect(() => {
+    didMountRef.current = true;
+  }, []);
+
+  if (langParam && !localeMeta) {
+    return <NotFoundPage />;
+  }
+
+  const activeLocale = localeMeta!;
+  const selectedLang = activeLocale.code;
   const currentLangObj: LanguageOption =
-    TOP_15_LANGUAGES.find((l) => l.code === selectedLang) || TOP_15_LANGUAGES[0];
+    WORLD_20_LANGUAGES.find((l) => l.code === selectedLang) || WORLD_20_LANGUAGES[0];
   const t = ESSAY_TRANSLATIONS[selectedLang] || ESSAY_TRANSLATIONS.en;
   const isRTL = currentLangObj.dir === 'rtl';
-
-  const handleLangChange = (code: string) => {
-    sound.playClick(450);
-    setSelectedLang(code);
-  };
 
   const toggleFaq = (index: number) => {
     sound.playClick(400);
@@ -45,9 +59,13 @@ export const GlobalCompendiumPage: React.FC = () => {
       dir={currentLangObj.dir}
     >
       <SEO
-        title="Global Compendium (15 Languages) | Ludo Dethroned 5 Way & 4 Way Two Dice — 3D Ludo-style strategy game"
-        description="Read the official Global Compendium of Ludo Dethroned 5 Way & 4 Way Two Dice, a 3D Ludo-style strategy game, in 15 world languages: philosophy, rules, comparative matrix, and FAQs."
-        canonicalPath="/global-compendium"
+        title={activeLocale.seoTitle}
+        description={activeLocale.seoDescription}
+        canonicalPath={activeLocale.canonicalPath}
+        htmlLang={activeLocale.htmlLang}
+        dir={activeLocale.dir}
+        includeCompendiumHreflang
+        skipScrollTop={didMountRef.current}
       />
 
       {/* Unified Midnight Black Frosted Glass Page Heading Card */}
@@ -59,7 +77,7 @@ export const GlobalCompendiumPage: React.FC = () => {
         <div className="relative z-10 max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#05121d]/85 backdrop-blur-sm border border-[#0297DE]/60 text-[#0297DE] text-xs font-mono font-black tracking-widest uppercase mb-4 shadow-xs">
             <Globe className="w-4 h-4 text-[#0297DE]" />
-            <span>GLOBAL COMPENDIUM • TOP 15 WORLD LANGUAGES</span>
+            <span>GLOBAL COMPENDIUM • ALL 20 WORLD LANGUAGES</span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black font-['Chakra_Petch'] text-white uppercase tracking-tight leading-tight">
@@ -71,12 +89,12 @@ export const GlobalCompendiumPage: React.FC = () => {
           </p>
 
           <p className="text-slate-300 font-medium text-sm sm:text-base mt-2 leading-relaxed font-['Outfit'] max-w-3xl mx-auto">
-            The complete four-part philosophical manifesto, canonical rules overview, comparative gameplay matrix, and creator answers for Ludo Dethroned 5 Way & 4 Way Two Dice across 15 world languages.
+            The complete four-part philosophical manifesto, Creator&apos;s Letter (Developer Dispatch #01), canonical 12-rule architecture (5-Way 70 steps &amp; 4-Way/2-Way 57 steps), comparative gameplay matrix, and creator answers across all 20 game languages.
           </p>
         </div>
       </div>
 
-      {/* Top 15 Languages Selector Bar (Midnight Black Frosted Glass) */}
+      {/* 20 Languages Selector Bar */}
       <div
         dir="ltr"
         className="mb-14 p-5 sm:p-7 rounded-3xl bg-[#02070A]/80 hover:bg-[#05121d]/88 border-2 border-[#0297DE]/30 backdrop-blur-md shadow-2xl transition-all"
@@ -88,10 +106,10 @@ export const GlobalCompendiumPage: React.FC = () => {
             </span>
             <div className="text-left">
               <h2 className="text-sm sm:text-base font-black font-['Chakra_Petch'] text-white uppercase tracking-wider">
-                SELECT LANGUAGE • 15 NATIVE EDITIONS
+                SELECT LANGUAGE • 20 NATIVE GAME EDITIONS
               </h2>
               <p className="text-xs text-slate-400 font-mono font-bold">
-                Switch language instantly to read the entire 4-part compendium
+                Switch language instantly to read the entire 4-part compendium in any of our 20 native tongues
               </p>
             </div>
           </div>
@@ -104,13 +122,16 @@ export const GlobalCompendiumPage: React.FC = () => {
         </div>
 
         <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2">
-          {TOP_15_LANGUAGES.map((lang) => {
+          {WORLD_20_LANGUAGES.map((lang) => {
             const isSelected = lang.code === selectedLang;
+            const targetPath = lang.code === 'en' ? '/global-compendium' : `/global-compendium/${lang.code}`;
             return (
-              <button
+              <Link
                 key={lang.code}
-                onClick={() => handleLangChange(lang.code)}
-                className={`px-3.5 py-2 rounded-xl text-xs font-mono font-bold whitespace-nowrap transition-all cursor-pointer flex items-center gap-1.5 border-2 ${
+                to={targetPath}
+                hrefLang={lang.code}
+                onClick={() => sound.playClick(450)}
+                className={`px-3.5 py-2 rounded-xl text-xs font-mono font-bold whitespace-nowrap transition-all cursor-pointer flex items-center gap-1.5 border-2 no-underline ${
                   isSelected
                     ? 'bg-[#0297DE] text-white border-[#0297DE] shadow-[0_0_15px_rgba(2,151,222,0.48)] scale-105'
                     : 'bg-[#05121d]/75 hover:bg-[#05121d] text-slate-200 border-[#0297DE]/25 hover:border-[#0297DE]'
@@ -118,7 +139,7 @@ export const GlobalCompendiumPage: React.FC = () => {
               >
                 <span>{lang.flag}</span>
                 <span>{lang.nativeName}</span>
-              </button>
+              </Link>
             );
           })}
         </div>
@@ -150,6 +171,66 @@ export const GlobalCompendiumPage: React.FC = () => {
           <p>{t.part1Body4}</p>
         </div>
       </article>
+
+      {/* Creator's Letter / Official Developer Dispatch #01 (Translated in All 20 Languages) */}
+      <section
+        id="creator-dispatch"
+        className="mb-14 p-6 sm:p-12 rounded-3xl bg-[#02070A]/84 hover:bg-[#05121d]/90 border-2 border-[#FC734D]/45 backdrop-blur-md shadow-2xl relative overflow-hidden transition-all"
+      >
+        <div className="absolute inset-0 bg-gradient-to-br from-[#FC734D]/12 via-transparent to-[#0297DE]/12 pointer-events-none opacity-85" />
+        <div className="relative z-10">
+          <div className="flex flex-wrap items-center gap-2.5 mb-4">
+            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#05121d]/85 backdrop-blur-sm border border-[#FC734D]/65 text-[#FC734D] text-xs font-mono font-black tracking-widest uppercase shadow-xs">
+              <Crown className="w-3.5 h-3.5 text-[#FC734D]" />
+              <span>{t.dispatch.badge}</span>
+            </span>
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#05121d]/85 backdrop-blur-sm border border-[#0297DE]/50 text-[#0297DE] text-xs font-mono font-bold">
+              <span>{currentLangObj.flag} {currentLangObj.nativeName}</span>
+            </span>
+          </div>
+
+          <h2 className="text-2xl sm:text-4xl font-black font-['Chakra_Petch'] text-white uppercase leading-tight">
+            {t.dispatch.title}
+          </h2>
+          <p className="text-xs sm:text-sm text-slate-400 font-mono font-bold mt-2 mb-6">
+            Shahbaz Yawer Khan • Creator &amp; Lead Developer
+          </p>
+
+          <div className="space-y-4 text-slate-200 text-sm sm:text-base leading-relaxed font-['Outfit'] font-medium">
+            <h3 className="text-lg sm:text-xl font-black text-white font-['Chakra_Petch']">
+              {t.dispatch.greeting}
+            </h3>
+            <p>{t.dispatch.body1}</p>
+            <p>{t.dispatch.body2}</p>
+            <p>{t.dispatch.body3}</p>
+
+            <div className="my-6 p-5 sm:p-6 rounded-2xl bg-[#05121d]/90 backdrop-blur-md border-2 border-[#FC734D]/75 shadow-lg">
+              <p className="text-base sm:text-xl font-black text-[#FC734D] font-['Chakra_Petch'] italic tracking-wide">
+                &ldquo;{t.dispatch.quote}&rdquo;
+              </p>
+              <p className="text-xs sm:text-sm text-[#0297DE] mt-1.5 font-mono font-bold">
+                — {t.dispatch.quoteSub}
+              </p>
+            </div>
+
+            <p>{t.dispatch.body4}</p>
+
+            <div className="pt-5 mt-6 border-t border-[#0297DE]/25 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <p className="font-['Chakra_Petch'] font-black text-white text-base">
+                  {t.dispatch.signoff}
+                </p>
+                <p className="text-sm font-black text-[#FC734D] mt-1">
+                  Shahbaz Yawer Khan
+                </p>
+              </div>
+              <span dir="ltr" className="text-xs font-mono font-bold text-[#0297DE]">
+                https://ludodethroned.com
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Part II: Tactical Drama & Game Design */}
       <section className="mb-14 p-6 sm:p-10 rounded-3xl bg-[#02070A]/80 hover:bg-[#05121d]/88 border-2 border-[#0297DE]/30 backdrop-blur-md shadow-2xl relative overflow-hidden transition-all">

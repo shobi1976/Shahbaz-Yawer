@@ -7,11 +7,11 @@ const FIVE_KEY_RULES_STORAGE_KEY = 'five_key_rules_dismissed';
 const FIVE_KEY_RULES_SYNC_EVENT = 'five-key-rules-sync';
 
 export const FIVE_KEY_RULES: readonly string[] = [
-  'Capturing is compulsory.',
-  'You roll two dice and can combine them or split them.',
-  'Rolling 6+6 gives an extra turn.',
-  'Star squares and your coloured home path are safe.',
-  'The match ends the moment someone wins.',
+  'Capturing is compulsory (5-Way rule: 2 required if 2 sequential single-die captures exist, else 1—plus mid-turn unlocks after Die 1); skipping returns candidate tokens to base even if dodging onto home path.',
+  'Roll two dice every turn: split across 2+ tokens, double-tap an on-path token for a Combined Sprint, and obey the 3-case Full-Roll Home Entry & Win Guard (Lone Runner, 4th Outside Runner, Dead Remaining Die).',
+  'Single 6 deploys 1 token onto your safe Start square; Double 6 (6+6) grants unlimited extra turns.',
+  'Start squares, Star squares, and your coloured home path are safe; 2–4 friendly tokens form a Stack Shield (myCount >= otherCount), plus Local/VS AI gives a 1x Match Save Token Shield Ad.',
+  'Place all 4 tokens onto your coloured home path (or choose Gul or Pass? at Centre Home) to end the T20 match immediately; optional Lucky Wish unlocks after a 4-roll cooldown + Ad.',
 ];
 
 export interface NotTraditionalCardItem {
@@ -21,36 +21,36 @@ export interface NotTraditionalCardItem {
 
 export const NOT_TRADITIONAL_LUDO_CARDS: readonly NotTraditionalCardItem[] = [
   {
-    title: '5 & 4 players, two dice',
-    text: '5 & 4 players share one 3D board. Each turn you roll two dice and choose: use both on one token, or split them between two.',
+    title: '5-Way, 4-Way & 2-Way (Green vs Blue)',
+    text: '5-Way (Blue→Orange→Green→Red→Yellow, 70 steps) and 4-Way (Red→Green→Yellow→Blue, 57 steps, plus 2-Way 1v1 pitting Green vs Blue). Split two dice, double-tap for a Combined Sprint, and follow the 3-case Full-Roll Guard.',
   },
   {
-    title: 'Every roll adds pressure',
-    text: "Capturing is compulsory. If you can capture and don't, the token that could have captured goes back to base. Traditional Ludo usually makes capturing optional.",
+    title: 'Sequential Capture & Match 4+ Save',
+    text: 'Canonical 5-Way quota: 2 required if 2 sequential single-die captures exist, else 1 across single/total/pair (including mid-turn unlocks). Match 1–3 show warnings; Match 4+ gives 2x Ad Penalty Saves.',
   },
   {
-    title: 'No free favours',
-    text: 'Because capturing is compulsory, sparing a friend costs you a token. Everyone has the same goal: win, or stop the winner.',
+    title: 'Start & Star anchors + 1x AI Shield',
+    text: 'Start squares and Star squares are safe sanctuaries. On open squares, 2–4 friendly tokens form a Stack Shield (myCount >= otherCount)—and Local/VS Bot gives a 1x Match Save Token Shield Ad.',
   },
   {
     title: 'The match ends at the first win',
-    text: 'No playing on for last place. The other players are ranked by progress, so every turn is about winning or stopping the winner.',
+    text: 'No slow endgame for last place. Surviving players rank by progress %, pushing everyone into fast T20 intensity from turn one.',
   },
   {
-    title: 'You win on the coloured path',
-    text: 'Get all four tokens onto your coloured home path. You never wait for an exact number to finish. The centre home is only a bonus turn.',
+    title: '4th-Token Guard & "Gul or Pass?"',
+    text: 'Win when all 4 reach home path with no dead die left (3 inside blocks single-die 4th win unless combined or inner die spent). 1 active runner at Centre (56/69) picks GUL (+Bonus) or PASS safely.',
   },
   {
-    title: 'A lead is hard to hold',
-    text: 'Safe squares and pairs protect your tokens, while AI opponents hunt the leader and trailing players can set up captures for each other.',
+    title: 'Sacrifice & Alliance against leader',
+    text: 'When a leader nears ~75%–80% progress with 2+ advancing tokens, AI and trailing players form temporary pressure and calculated sacrifices to earn rerolls and ambush them.',
   },
   {
-    title: 'Chances to come back',
-    text: 'Lucky 7 turns a total of 7 into 6+6 and an extra turn when none of your tokens are on the open track, and a once-per-match Lucky Wish rolls the numbers you chose.',
+    title: 'Lucky 7 & 4-Roll Lucky Wish',
+    text: 'With 0 on open track AND ≥1 in base, sum 7 (1+6, 2+5, 3+4) becomes 6+6 + Extra Turn. Optional Lucky Wish sets 2 numbers (no 6+6), cools down for 4 rolls, then rolls via Ad 1x per match.',
   },
   {
-    title: 'Defend or attack',
-    text: 'Like a T20 captain, you choose when to hold a token back and when to run it forward.',
+    title: 'T20 Captain & Auto-Play Timer',
+    text: 'Choose 60s, 90s, 120s, or Off. If the timer hits 0, Auto-Play executes legal moves automatically (and auto-PASSes any open "Gul or Pass?" prompt).',
   },
 ];
 
@@ -145,7 +145,7 @@ export const StartHereStrip: React.FC = () => {
               className="min-h-[48px] px-6 sm:px-8 py-3.5 sm:py-4 rounded-2xl bg-[#FC734D] hover:bg-[#ff8866] text-[#02070A] font-black font-['Chakra_Petch'] text-base tracking-wide shadow-[0_0_25px_rgba(252,115,77,0.48)] transition-all cursor-pointer inline-flex items-center justify-center gap-3 transform hover:scale-105 text-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0297DE] focus-visible:ring-offset-2 focus-visible:ring-offset-[#02070A]"
             >
               <BookOpen className="w-5 h-5 shrink-0" />
-              <span>Start here: learn in a few minutes</span>
+              <span>Open How to Play Guide</span>
               <ArrowRight className="w-5 h-5 shrink-0" />
             </Link>
           </div>

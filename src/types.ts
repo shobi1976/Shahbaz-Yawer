@@ -48,8 +48,11 @@ export interface FaqItem {
 
 export interface TutorialSlide {
   number: number;
+  section?: 'walkthrough' | 'rules';
+  badge?: string;
   title: string;
   content: string;
+  bullets?: string[];
   example: string;
 }
 

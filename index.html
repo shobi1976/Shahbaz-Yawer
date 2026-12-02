@@ -111,16 +111,20 @@
           },
           "numberOfPlayers": {
             "@type": "QuantitativeValue",
-            "minValue": 4,
+            "minValue": 2,
             "maxValue": 5
           },
           "gameItem": [
-            "3D 5 Way & 4 Way Board",
+            "3D 5-Way & 4-Way (with 2-Way Option) Boards",
             "3D Tokens",
             "Animated 3D Dual Dice Engine",
+            "Lone Token Full-Sum Rule",
+            "Start & Star Safe Squares + Stack Shields",
+            "Gul or Pass? Centre Home Choice",
             "Lucky 7 Bonus System",
             "Lucky Wish Golden Star",
-            "Missed Capture Penalty",
+            "Compulsory Capture & Penalty Warning",
+            "Auto-Play Turn Timer (60/90/120s/Off)",
             "12 Canonical Rules"
           ],
           "playMode": ["MultiPlayer"],
@@ -149,312 +153,74 @@
             {
               "@type": "ListItem",
               "position": 1,
-              "name": "Rule 1: The goal",
-              "description": "The first player to get all four of their tokens onto their coloured home path wins. A token does not need to reach the centre home. A token that reaches the centre home also counts."
+              "name": "Rule 1: Two games & the goal",
+              "description": "Two games: 5-Way (5 players) and 4-Way (4 players, featuring a built-in 2-Way 1v1 option inside 4-Way). First player to get all four tokens onto their coloured home path (or centre home) wins."
             },
             {
               "@type": "ListItem",
               "position": 2,
-              "name": "Rule 2: Two dice",
-              "description": "On your turn you roll two dice. You can use both dice on one token, which moves the total of the two dice, or use one die on each of two different tokens. If you have no legal move, your turn passes to the next player. Tokens travel clockwise around the open track, and turns pass clockwise from player to player."
+              "name": "Rule 2: Two dice & Lone Token Rule",
+              "description": "Roll two dice every turn. With 2+ active tokens, apply one die per move. When only 1 active token is on the board and both dice remain unspent, move it by the combined sum—and it can ONLY enter your coloured home path or centre home using the full combined total. If no legal move exists, your turn ends and passes clockwise."
             },
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Rule 3: Sixes",
-              "description": "A single 6 brings a token out of base onto the open track. Rolling 6+6 gives you an extra turn, with no limit on consecutive double sixes."
+              "name": "Rule 3: Sixes & Start squares",
+              "description": "A single 6 deploys 1 token onto your safe Start square with no extra turn. Rolling Double 6 (6+6) gives an unlimited extra turn with zero 3-six forfeiture penalty."
             },
             {
               "@type": "ListItem",
               "position": 4,
-              "name": "Rule 4: Capturing",
-              "description": "If your token lands on a square where a single opponent token stands on the open track, that token is captured and returns to its base. A capture can be made with one die or with the total of both dice. Every capture gives the capturing player a reroll."
+              "name": "Rule 4: Capturing & reroll",
+              "description": "Landing on a non-safe open square captures all opponent tokens of that colour there when your tokens on that square equal or outnumber theirs (myCount >= otherCount), returning them to base and granting 1 reroll."
             },
             {
               "@type": "ListItem",
               "position": 5,
               "name": "Rule 5: Safe places",
-              "description": "A token cannot be captured when it is on a star square, on its coloured home path or in base. Star squares are safe for every player."
+              "description": "Both Start squares and Star squares on the shared track are safe for every player, alongside your coloured home path, centre home, and base."
             },
             {
               "@type": "ListItem",
               "position": 6,
-              "name": "Rule 6: Pairs",
-              "description": "Two tokens of the same colour on the same square are a pair. A pair cannot be captured by a single token landing on it. A pair can be captured only when two of an opponent’s tokens land on that square together, one with each die, even if they start from different squares. Capturing a pair gives one reroll. A pair on a star square is always safe. You can split your own pair freely."
+              "name": "Rule 6: Stacks / pairs",
+              "description": "2, 3, or 4 friendly tokens on a non-safe square form a protected stack/shield. Attackers can capture a stack only when their tokens reaching that square match or outnumber defenders (myCount >= otherCount). Moving 1 token leaves partner tokens stationary."
             },
             {
               "@type": "ListItem",
               "position": 7,
               "name": "Rule 7: Missed Capture Penalty",
-              "description": "If one of your tokens could capture an opponent’s token on the open track, you must capture. If you finish your move without capturing, the token that could have captured is sent back to its base."
+              "description": "Capturing on non-safe open squares is compulsory across single-die, 2-die total (final square), and 2-token pair options. If capturesMade < required, every non-capturing candidate token returns to base—even if it dodged onto its coloured home path. Warning is enabled by default for the first 3 matches."
             },
             {
               "@type": "ListItem",
               "position": 8,
-              "name": "Rule 8: Centre home bonus",
-              "description": "Moving a token into the centre home needs an exact roll. It gives you an extra turn."
+              "name": "Rule 8: Centre home (\"Gul or Pass?\")",
+              "description": "Reaching Centre Home (56 in 4-Way / 69 in 5-Way) requires an exact roll. When 1 active runner lands there on the full roll, \"Gul or Pass?\" lets you pick GUL (enter + Bonus Turn) or PASS (stay safe on coloured home path & pass turn). 2+ active tokens enter GUL directly."
             },
             {
               "@type": "ListItem",
               "position": 9,
               "name": "Rule 9: Lucky 7",
-              "description": "If none of your tokens are on the open track, a roll that totals 7 counts as 6+6 and gives you an extra turn. Each of the two 6s can bring a token out of base, so two tokens can come out together. A token is not on the open track if it is in your base, on your coloured home path or in the centre home. If even one of your tokens is on the open track, a total of 7 is an ordinary 7."
+              "description": "Triggers ONLY when 0 tokens are on the open track AND at least 1 token remains in base (any others safely on coloured home path or centre home). Rolling 1+6, 2+5, or 3+4 converts immediately to 6+6 plus an Extra Turn."
             },
             {
               "@type": "ListItem",
               "position": 10,
               "name": "Rule 10: Lucky Wish",
-              "description": "Before the match, you choose two dice numbers. Once per match, on any turn, you can use the Golden Star to roll exactly those two numbers instead of rolling randomly. You cannot choose 6 and 6. Each wish can be used once."
+              "description": "Before the match, choose two dice numbers (6 and 6 not allowed). Once per match, tap the Golden Star to roll those exact numbers."
             },
             {
               "@type": "ListItem",
               "position": 11,
-              "name": "Rule 11: Turn timer",
-              "description": "The room host sets the turn timer: 60, 90 or 120 seconds, or off. When the timer is on and your time runs out, your turn passes to the next player."
+              "name": "Rule 11: Optional Auto-Play turn timer",
+              "description": "The host selects 60, 90, or 120 seconds, or Off. When active time reaches 0, Auto-Play executes legal moves automatically (and auto-PASSes any open \"Gul or Pass?\" prompt)."
             },
             {
               "@type": "ListItem",
               "position": 12,
-              "name": "Rule 12: End of the match",
-              "description": "The match ends as soon as a player wins. The other players are ranked by the progress percentage shown on the progress bar. Once a winner is decided there is nothing left to play for, so every other player aims to win or to stop the winner."
-            }
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://ludodethroned.com/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What is Ludo Dethroned 5 Way & 4 Way Two Dice?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A 5 Way & 4 Way (five-player and four-player), 3D Ludo-style strategy game played with two dice (also widely searched as 2 dice, double dice, and 2 dies). Each player has four tokens, and the first player to get all four onto their coloured home path wins. The game is played on a 3D board with 3D tokens and dice."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How many players can play?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "5 Way (five players) & 4 Way (four players). Matches can include AI opponents."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How many tokens does each player have?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Four."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How many dice are used?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Two dice are used on every turn."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I play against AI opponents?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Matches can include AI opponents."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How do I win?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Be the first player to get all four of your tokens onto your coloured home path. The match ends as soon as someone wins."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do I have to reach the centre home to win?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. Getting all four tokens onto your coloured home path is enough. A token that reaches the centre home also counts."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How do I bring a token out of base?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Roll a 6. A single 6 brings one token out."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the Missed Capture Penalty?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "If one of your tokens could capture an opponent’s token and you finish your move without capturing, that token is sent back to its base."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is Lucky 7?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "If none of your tokens are on the open track, a roll that totals 7 counts as 6+6 and gives you an extra turn."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the Lucky Wish?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A once-per-match guaranteed roll. You choose two dice numbers before the match, and you can use the Golden Star once to roll exactly those numbers."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is there a turn timer?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, and it is optional. The room host chooses 60, 90 or 120 seconds, or turns it off."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "When does the match end?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "As soon as one player wins."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do I need to read the rules before I play?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "You can start right away, but reading the How to Play page takes a few minutes and covers the rules that surprise people most: compulsory capture, two dice and sixes."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is there a tutorial?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. There is the How to Play page, and there are tutorial slides in the game."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What are the five rules to know before my first match?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Capturing is compulsory. You roll two dice and can combine or split them. Rolling 6+6 gives an extra turn. Star squares and your coloured home path are safe. The match ends the moment someone wins."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is the game really 3D?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. The board, the tokens and the dice are shown in 3D."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How is it different from traditional Ludo?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "It has 5 & 4 players, two dice, compulsory capturing, a win on the coloured path and a match that ends at the first win. It also adds Lucky 7 and the Lucky Wish."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Why is capturing compulsory?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "So that everyone plays for the same goal. Sparing a friend costs you a token, which keeps the table competitive."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I spare a friend’s token?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Not for free. If you can capture and do not, the token that could have captured goes back to base."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Why don’t I need to reach the centre to win?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Reaching your coloured home path is enough, so you never wait for an exact number to finish. The centre is a bonus: moving into it needs an exact roll and gives an extra turn."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do I have to wait for the other players to finish?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. The match ends as soon as one player wins, and the others are ranked by progress percentage."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the difference between one die and two dice?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Two dice move you about twice as far per roll (an average of 7 against 3.5), show at least one 6 on about 31% of rolls instead of about 17%, and let you combine or split the dice."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Which total is the most common with two dice?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "7. It comes up on 6 of 36 rolls, about 17%."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How likely is it that an opponent hits my token?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "For one opponent token behind you, about 31% to 44% when it is 1 to 6 squares behind, about 17% at 7 squares, and then falling to about 3% at 12 squares. Beyond 12 squares it cannot reach you in one roll."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is it better to play aggressively or defensively?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Both can work if you know when to use each. Defend when the stars ahead are crowded, when a valuable token is exposed, or when you are the leader. Attack when the stars ahead are empty, when a rival has two tokens left, or when you are far behind."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What should I do when the stars ahead are crowded?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Hold your token back, move another one, or wait for the number that lands it on a safe star. You can only hold back when no capture is forced."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What should I do near my coloured home path?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Protect your valuable tokens. Safe progress onto the coloured path is usually better than a risky extra move, unless that move hits the leader."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I hold a token back when I could capture?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. A possible capture is compulsory. Skipping it sends the token that could have captured back to base."
-              }
+              "name": "Rule 12: Sacrifice, Alliance & Instant T20 Finish",
+              "description": "No permanent teams exist, yet around ~75%–80% progress trailing players (and AI) coordinate temporary pressure and calculated sacrifices. The match ends immediately when one player places all 4 tokens onto their coloured home path (or centre home), ranking others by progress %."
             }
           ]
         }
@@ -492,66 +258,28 @@
     <noscript>
       <div style="padding: 2rem; max-width: 900px; margin: 0 auto; font-family: sans-serif; color: #fff; background: #02070A; line-height: 1.6;">
         <h1>Ludo Dethroned 5 Way &amp; 4 Way Two Dice — Official Dual-Dice Strategy Ludo</h1>
-        
-        <div lang="ur-Latn" dir="ltr">
-          <h2>Hissa Awwal: Afsana Nahi, Insaan Ki Khuli Fitri Jibillat: "Jeetne Wale Ko Match Mat Jeetne Do"</h2>
-          <p>
-            "DON'T LET THE WINNER WIN THE MATCH" — Rawayati Ludo ka bebaak taqabuli jaiza, falsafa, aur tafseeli qawaneen.
-            Rawayati Ludo mein aik daana tha jis par insaan qismat ke aage haath phailaye baitha rehta tha. Ludo Dethroned 5 Way &amp; 4 Way Two Dice maidan-e-jang hai jahan double dice aur strategy ke zariye aage nikalne wale leader ko roka jata hai.
-          </p>
-        </div>
-
-        <h2>Part I: The Philosophy: "Don't Let the Winner Win the Match"</h2>
         <p>
-          Ludo Dethroned 5 Way &amp; 4 Way Two Dice is a 5 Way &amp; 4 Way, 3D Ludo-style strategy game played with two dice. Played on a 3D board with 3D tokens and animated 3D dice. Each player has four tokens. The first player to get all four tokens onto their coloured home path wins, and the match ends as soon as someone wins. Think of it as a T20 match rather than a Test match.
+          Two 3D Ludo-style strategy games—5-Way (5 players, 64-square outer track / 70 total steps) and 4-Way (4 players with a built-in 2-Way 1v1 option, 52-square outer loop / 57 total steps)—played with two dice, Lone Token full-sum movement, Start &amp; Star safe squares, 2+ Stack shields, compulsory captures, &quot;Gul or Pass?&quot;, Lucky 7, Lucky Wish, 10 shared MP3 BGM tracks, and 20 languages.
         </p>
-
-        <h2>The 12 Rules of Ludo Dethroned 5 Way &amp; 4 Way Two Dice</h2>
-        <ol>
-          <li><strong>Rule 1: The goal.</strong> The first player to get all four of their tokens onto their coloured home path wins. A token does not need to reach the centre home. A token that reaches the centre home also counts.</li>
-          <li><strong>Rule 2: Two dice.</strong> On your turn you roll two dice. You can use both dice on one token, which moves the total of the two dice, or use one die on each of two different tokens. If you have no legal move, your turn passes to the next player. Tokens travel clockwise around the open track, and turns pass clockwise from player to player.</li>
-          <li><strong>Rule 3: Sixes.</strong> A single 6 brings a token out of base onto the open track. Rolling 6+6 gives you an extra turn, with no limit on consecutive double sixes.</li>
-          <li><strong>Rule 4: Capturing.</strong> If your token lands on a square where a single opponent token stands on the open track, that token is captured and returns to its base. A capture can be made with one die or with the total of both dice. Every capture gives the capturing player a reroll.</li>
-          <li><strong>Rule 5: Safe places.</strong> A token cannot be captured when it is on a star square, on its coloured home path or in base. Star squares are safe for every player.</li>
-          <li><strong>Rule 6: Pairs.</strong> Two tokens of the same colour on the same square are a pair. A pair cannot be captured by a single token landing on it. A pair can be captured only when two of an opponent’s tokens land on that square together, one with each die, even if they start from different squares. Capturing a pair gives one reroll. A pair on a star square is always safe. You can split your own pair freely.</li>
-          <li><strong>Rule 7: Missed Capture Penalty.</strong> If one of your tokens could capture an opponent’s token on the open track, you must capture. If you finish your move without capturing, the token that could have captured is sent back to its base.</li>
-          <li><strong>Rule 8: Centre home bonus.</strong> Moving a token into the centre home needs an exact roll. It gives you an extra turn.</li>
-          <li><strong>Rule 9: Lucky 7.</strong> If none of your tokens are on the open track, a roll that totals 7 counts as 6+6 and gives you an extra turn. Each of the two 6s can bring a token out of base, so two tokens can come out together. A token is not on the open track if it is in your base, on your coloured home path or in the centre home. If even one of your tokens is on the open track, a total of 7 is an ordinary 7.</li>
-          <li><strong>Rule 10: Lucky Wish.</strong> Before the match, you choose two dice numbers. Once per match, on any turn, you can use the Golden Star to roll exactly those two numbers instead of rolling randomly. You cannot choose 6 and 6. Each wish can be used once.</li>
-          <li><strong>Rule 11: Turn timer.</strong> The room host sets the turn timer: 60, 90 or 120 seconds, or off. When the timer is on and your time runs out, your turn passes to the next player.</li>
-          <li><strong>Rule 12: End of the match.</strong> The match ends as soon as a player wins. The other players are ranked by the progress percentage shown on the progress bar. Once a winner is decided there is nothing left to play for, so every other player aims to win or to stop the winner.</li>
-        </ol>
-
-        <h2>How to Play in 30 Seconds</h2>
-        <ul>
-          <li>5 Way &amp; 4 Way (five or four players), four tokens each, two dice every turn.</li>
-          <li>A single 6 brings a token out of base onto the open track. Rolling 6+6 gives you an extra turn.</li>
-          <li>Tokens travel around the shared open track. Landing on a lone opponent token captures it, and you roll again.</li>
-          <li>If you can capture, you must. Skipping a capture sends your token back to base.</li>
-          <li>Star squares and your coloured home path are safe.</li>
-          <li>The first player to get all four tokens onto their coloured home path wins, and the match ends there.</li>
-        </ul>
+        <nav>
+          <a href="/">Home</a> |
+          <a href="/play-4-way">Play 4 Way</a> |
+          <a href="/play-5-way">Play 5 Way</a> |
+          <a href="/start-here">Start Here</a> |
+          <a href="/not-traditional-ludo">Not Traditional Ludo</a> |
+          <a href="/how-to-play">How to Play</a> |
+          <a href="/rules">12 Canonical Rules</a> |
+          <a href="/strategies">Strategies &amp; Tactics</a> |
+          <a href="/global-compendium">Global Compendium (20 Languages)</a> |
+          <a href="/faq">FAQ</a> |
+          <a href="/about">About</a> |
+          <a href="/contact">Contact</a> |
+          <a href="/privacy">Privacy Policy</a>
+        </nav>
       </div>
     </noscript>
 
-    <div id="root">
-      <!-- Crawlable Static Shell: Hydrated by React main.tsx upon script execution -->
-      <header style="opacity: 0.01; position: absolute; pointer-events: none;" aria-hidden="false">
-        <h1>Ludo Dethroned 5 Way &amp; 4 Way Two Dice — Official 3D Ludo-style strategy game</h1>
-        <p>A four-player and five-player, 3D Ludo-style strategy game played with two dice. Get all four of your tokens onto your coloured home path before anyone else does.</p>
-        <nav>
-          <a href="/">Home</a>
-          <a href="/how-to-play">How to Play</a>
-          <a href="/rules">12 Canonical Rules</a>
-          <a href="/strategies">Strategies &amp; Tactics</a>
-          <a href="/global-compendium">Global Compendium (15 Languages)</a>
-          <a href="/faq">Frequently Asked Questions</a>
-          <a href="/about">About</a>
-          <a href="/contact">Contact</a>
-          <a href="/privacy">Privacy Policy</a>
-        </nav>
-      </header>
-    </div>
+    <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -1,29 +1,29 @@
 # Ludo Dethroned 5 Way & 4 Way Two Dice
 
-> Ludo Dethroned 5 Way & 4 Way Two Dice is a five-player, 3D Ludo-style strategy game played with two dice, where the first player to get all four tokens onto their coloured home path wins. The game is played on a 3D board with 3D tokens and dice.
+> Ludo Dethroned 5 Way & 4 Way Two Dice encompasses two 3D Ludo-style strategy games—5-Way (5 players) and 4-Way (4 players, with a built-in 2-Way 1v1 option inside 4-Way)—played with two dice. First player to get all four tokens onto their coloured home path (or choose "Gul or Pass?" at Centre Home) wins immediately.
 
 - Homepage: https://ludodethroned.com/
 - Play 4 Way Arena: https://ludodethroned.com/play-4-way
 - Play 5 Way Arena: https://ludodethroned.com/play-5-way
-- How to Play: https://ludodethroned.com/how-to-play
-- Rules (12 Rules): https://ludodethroned.com/rules
-- Strategies: https://ludodethroned.com/strategies
-- Global Compendium (15 Languages): https://ludodethroned.com/global-compendium
+- Start Here: https://ludodethroned.com/start-here
+- Not Traditional Ludo: https://ludodethroned.com/not-traditional-ludo
+- How to Play (5 Steps & 13 Play Guides): https://ludodethroned.com/how-to-play
+- Rules (12 Canonical Rules): https://ludodethroned.com/rules
+- Strategies & Tactics: https://ludodethroned.com/strategies
+- Global Compendium (20 Languages): https://ludodethroned.com/global-compendium
 - FAQ: https://ludodethroned.com/faq
+- Parcheesi 2-Dice Rules (USA / English): https://ludodethroned.com/parcheesi-2-dice-rules
+- Parchís Dos Dados Online (Spain & LatAm / Spanish): https://ludodethroned.com/parchis-online-dos-dados
 - About: https://ludodethroned.com/about
 - Contact: https://ludodethroned.com/contact
 - Privacy Policy: https://ludodethroned.com/privacy
 
 ## Summary of Confirmed Rules & Facts
-- Players and tokens: Five players, four tokens each. Player colours: red, green, yellow, blue and orange.
-- Dice: Two dice used on every turn. Use both on one token, or one on each of two tokens. If you have no legal move, the turn passes. Tokens and turns move clockwise.
-- Sixes: A single 6 brings a token out of base. Every 6 gives an extra turn, with no limit on how many in a row.
-- Capturing: Landing on a lone opponent token on the open track sends it to base and gives you a reroll. Compulsory under Rule 7.
-- Safe from capture: Star squares, coloured home paths and base. A pair is safe from a single token.
-- Pairs: Two tokens of the same colour on the same square. Captured only when two opposing tokens land together, one with each die. Capturing a pair gives one reroll. A pair can be split freely.
-- Missed Capture Penalty: If you could capture and did not, the token that could have captured goes back to base.
-- Centre home: Reaching it needs an exact roll and gives an extra turn, but it is not needed to win.
-- Lucky 7: With no token on the open track, a total of 7 counts as 6+6 and gives an extra turn. Two tokens can come out of base.
-- Lucky Wish: Two numbers chosen before the match, used once on any turn, 6 and 6 not allowed. A wish totalling 7 can trigger Lucky 7.
-- Turn timer: Optional, set by the room host (60, 90, 120 seconds or off). When it runs out, the turn passes.
-- End of the match: The match ends as soon as a player wins. The other players are ranked by progress percentage.
+- Two Games, Seat Order & Track Geometry: 5-Way has 5 players clockwise (Blue → Orange → Green → Red → Yellow) on a 64-square outer track (0–63 open + 5 coloured home squares + 1 Centre Home = 70 total steps, 10 safe squares: 5 Start + 5 Star). 4-Way has 4 players clockwise (Red → Green → Yellow → Blue/Cyan) on a 52-square outer loop (0–50 open + 5 home + 1 Centre = 57 total steps, 8 safe squares: 4 Start + 4 Star), and its built-in 2-Way 1v1 mode pits Green vs Blue/Cyan.
+- Dice, Double-Tap Sprint & 3-Case Full-Roll Guard: Two dice are rolled every turn. With 2+ active tokens, apply one die per move OR double-tap an eligible on-path token (when both dice remain unspent) for a Combined Double-Die Sprint (<= 56/69). Single-die entry onto your coloured home path, Centre Home, or winning is blocked while the 2nd die stays unspent in 3 cases: (1) Lone Active Runner, (2) Final 4th Outside Runner with 3 inside (e.g., 6+4 / 6+2 six steps out must spend 4/2 inside first or use combined total), and (3) Dead Remaining Die.
+- Sixes & Start Squares: A single 6 deploys 1 token onto your safe Start square with no extra turn. Double 6 (6+6) grants unlimited extra turns with zero 3-six forfeiture.
+- Safe Squares, Stack Shields & 1x Local Shield: Both Start squares and Star squares on the shared track are safe for every player, alongside your coloured home path, Centre Home, and base. On non-safe open squares, 2–4 friendly tokens form a protected Stack Shield captured only when attackers match or outnumber defenders (myCount >= otherCount). In Local / VS Bot modes only (disabled Online), an attacked human gets a 1x per-match Save Token Shield Ad.
+- Compulsory Capture (5-Way Sequential Rule) & Match 4+ Save: Evaluates single-die, 2-die total (final square), and 2-token pair options. If 2 sequential single-die captures exist, BOTH 2 are required (even if a total or pair option also exists); else 1 capture is required. Moving Die 1 into capture range for Die 2 also unlocks a compulsory capture mid-turn. Skipping returns candidate tokens to base—even if dodging onto home path. Match 1–3 give free warnings; Match 4+ offers 2x Rewarded Ad Penalty Saves per match.
+- Centre Home ("Gul or Pass?"): Reaching Centre Home (56 in 4-Way / 69 in 5-Way) requires an exact roll. With 1 active runner on the full roll, choose GUL (enter + Bonus Turn) or PASS (stay safe on coloured home path). 2+ active tokens enter GUL directly; timeout auto-PASSes.
+- Lucky 7 & 4-Roll Golden Star Wish: Lucky 7 triggers only when 0 tokens are on the open track AND >=1 token is in base (1+6, 2+5, 3+4 converts to 6+6 + Extra Turn). Lucky Wish is optional by default (no 6+6); setting/changing triggers a 4-normal-roll cooldown before watching a short Ad unlocks Golden Star once per match.
+- Voice, Audio & 20 Languages: Both games share the same 10 bundled looping BGM MP3 tracks plus custom local song upload, 20 character/animal WebAudio synths with ducking, EN/HI/UR banter, and 20 native languages. 5-Way supports live WebRTC voice calls; 4-Way features 6.5s Adaptive WAV Voice Notes & Private Voice Whispers (Hidden or Transparent host toggle).

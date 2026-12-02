@@ -4,21 +4,34 @@ import {
   Globe, BookOpen, Sparkles, HelpCircle, ArrowRight, UserCheck, 
   ShieldCheck, FileText, Mail, Flame, CheckCircle2, ChevronDown 
 } from 'lucide-react';
-import { TOP_15_LANGUAGES, ESSAY_TRANSLATIONS, LanguageOption } from '../data/essayTranslations';
+import { WORLD_20_LANGUAGES, ESSAY_TRANSLATIONS, LanguageOption } from '../data/essayTranslations';
 import { CANONICAL_FAQS } from '../data/canonicalContent';
 import { sound } from '../utils/audio';
 
-export const ContentAndFaqSection: React.FC = () => {
-  const [selectedLang, setSelectedLang] = useState<string>('en');
+interface ContentAndFaqSectionProps {
+  selectedLang?: string;
+  onSelectLang?: (code: string) => void;
+}
+
+export const ContentAndFaqSection: React.FC<ContentAndFaqSectionProps> = ({
+  selectedLang,
+  onSelectLang,
+}) => {
+  const [internalLang, setInternalLang] = useState<string>('en');
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
-  const currentLangObj: LanguageOption = TOP_15_LANGUAGES.find(l => l.code === selectedLang) || TOP_15_LANGUAGES[0];
-  const t = ESSAY_TRANSLATIONS[selectedLang] || ESSAY_TRANSLATIONS.en;
+  const activeLang = selectedLang ?? internalLang;
+  const currentLangObj: LanguageOption = WORLD_20_LANGUAGES.find(l => l.code === activeLang) || WORLD_20_LANGUAGES[0];
+  const t = ESSAY_TRANSLATIONS[activeLang] || ESSAY_TRANSLATIONS.en;
   const isRTL = currentLangObj.dir === 'rtl';
 
   const handleLangChange = (code: string) => {
     sound.playClick(450);
-    setSelectedLang(code);
+    if (onSelectLang) {
+      onSelectLang(code);
+    } else {
+      setInternalLang(code);
+    }
   };
 
   const toggleFaq = (index: number) => {
@@ -31,14 +44,12 @@ export const ContentAndFaqSection: React.FC = () => {
 
   return (
     <section 
-      id="faq-section" 
+      id="compendium-overview" 
       className={`py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative z-10 border-t border-[#0297DE]/25 ${isRTL ? 'text-right' : 'text-left'}`}
       dir={currentLangObj.dir}
     >
       
-      {/* ══════════════════════════════════════════════════════════════════════
-          TOP 15 LANGUAGES MULTI-LINGUAL SELECTOR BAR (MIDNIGHT BLACK GLASS)
-         ══════════════════════════════════════════════════════════════════════ */}
+      {/* WORLD 20 LANGUAGES MULTI-LINGUAL SELECTOR BAR */}
       <div className="mb-14 p-4 sm:p-6 rounded-3xl bg-[#02070A]/80 hover:bg-[#05121d]/88 border-2 border-[#0297DE]/30 backdrop-blur-md shadow-2xl transition-all">
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 mb-4">
           <div className="flex items-center gap-2.5">
@@ -47,10 +58,10 @@ export const ContentAndFaqSection: React.FC = () => {
             </span>
             <div>
               <h3 className="text-sm sm:text-base font-black font-['Chakra_Petch'] text-white uppercase tracking-wider">
-                GLOBAL COMPENDIUM • TOP 15 LANGUAGES
+                GLOBAL COMPENDIUM • ALL 20 GAME LANGUAGES
               </h3>
               <p className="text-xs text-slate-400 font-mono font-bold">
-                Read the philosophical essay in your native language
+                Read the philosophical essay &amp; Creator&apos;s Letter in any of our 20 native languages
               </p>
             </div>
           </div>
@@ -59,7 +70,7 @@ export const ContentAndFaqSection: React.FC = () => {
               CURRENT LOCALE: <strong className="text-[#FC734D]">{currentLangObj.nativeName} ({currentLangObj.name})</strong>
             </div>
             <Link
-              to="/global-compendium"
+              to={activeLang === 'en' ? '/global-compendium' : `/global-compendium/${activeLang}`}
               onClick={() => sound.playClick(450)}
               className="px-3.5 py-1 rounded-full bg-[#FC734D] hover:bg-[#ff8866] text-[#02070A] text-xs font-mono font-black transition-all flex items-center gap-1 shadow-sm"
             >
@@ -69,10 +80,10 @@ export const ContentAndFaqSection: React.FC = () => {
           </div>
         </div>
 
-        {/* 15 Language Buttons Bar */}
+        {/* 20 Language Buttons Bar */}
         <div className="flex items-center gap-1.5 sm:gap-2 overflow-x-auto pb-2 scrollbar-none">
-          {TOP_15_LANGUAGES.map((lang) => {
-            const isSelected = lang.code === selectedLang;
+          {WORLD_20_LANGUAGES.map((lang) => {
+            const isSelected = lang.code === activeLang;
             return (
               <button
                 key={lang.code}
@@ -99,17 +110,14 @@ export const ContentAndFaqSection: React.FC = () => {
         <div className="absolute top-0 right-0 w-96 h-96 bg-[#0297DE]/15 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 left-0 w-80 h-80 bg-[#FC734D]/12 rounded-full blur-3xl pointer-events-none" />
         
-        <header className="mb-8 relative z-10">
+        <header className="mb-6 relative z-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#05121d]/85 backdrop-blur-sm border border-[#FC734D]/65 text-[#FC734D] text-xs font-mono font-black tracking-widest uppercase mb-3 shadow-xs">
             <Flame className="w-3.5 h-3.5 text-[#FC734D]" />
-            <span>PART I • THE PHILOSOPHICAL ESSAY</span>
+            <span>PHILOSOPHY SPOTLIGHT • 20 LANGUAGES</span>
           </div>
           <h2 className="text-2xl sm:text-4xl font-black font-['Chakra_Petch'] text-white uppercase leading-tight">
             {t.part1Title}
           </h2>
-          <p className="text-slate-300 text-xs sm:text-sm font-mono mt-2 italic font-bold">
-            Played on a 3D board with 3D tokens and animated 3D dice.
-          </p>
           <p className="text-[#0297DE] text-xs sm:text-sm font-mono mt-1.5 italic font-bold">
             {t.part1Subtitle}
           </p>
@@ -119,11 +127,22 @@ export const ContentAndFaqSection: React.FC = () => {
           <p className="p-4 italic bg-[#05121d]/80 backdrop-blur-sm rounded-xl text-white font-bold border border-[#0297DE]/45">
             {t.part1Body1}
           </p>
-          <p>{t.part1Body2}</p>
           <p className="font-bold text-white text-base sm:text-lg">
             {t.part1Body3}
           </p>
-          <p>{t.part1Body4}</p>
+          <div className="pt-2 flex flex-wrap items-center justify-between gap-4 border-t border-[#0297DE]/25">
+            <p className="text-xs sm:text-sm text-slate-300 font-mono font-bold m-0">
+              Read all 4 parts, the 12 canonical rules, and the Classic vs. Dethroned matrix in {currentLangObj.nativeName}.
+            </p>
+            <Link
+              to={activeLang === 'en' ? '/global-compendium' : `/global-compendium/${activeLang}`}
+              onClick={() => sound.playClick(500)}
+              className="px-5 py-2.5 rounded-xl bg-[#FC734D] hover:bg-[#ff8866] text-[#02070A] font-black font-['Chakra_Petch'] text-xs sm:text-sm tracking-wider uppercase no-underline inline-flex items-center gap-2 transition-all shadow-[0_0_18px_rgba(252,115,77,0.4)]"
+            >
+              <span>Open Full 20-Language Compendium</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
         </div>
       </article>
 
@@ -136,16 +155,13 @@ export const ContentAndFaqSection: React.FC = () => {
           <div className="max-w-3xl text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#05121d]/85 backdrop-blur-sm border border-[#0297DE]/60 text-[#0297DE] text-xs font-mono font-black tracking-widest uppercase mb-3">
               <BookOpen className="w-3.5 h-3.5 text-[#0297DE]" />
-              <span>HOW TO PLAY • 12-CARD OFFICIAL GUIDE</span>
+              <span>HOW TO PLAY • 5 STEPS &amp; 13 OFFICIAL PLAY GUIDES</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black font-['Chakra_Petch'] text-white uppercase">
               HOW TO PLAY <span className="text-[#FC734D]">LUDO DETHRONED 5 WAY & 4 WAY TWO DICE</span>
             </h2>
             <p className="text-slate-300 text-xs sm:text-sm mt-2.5 leading-relaxed font-['Outfit'] font-medium">
-              Played on a 3D board with 3D tokens and animated 3D dice.
-            </p>
-            <p className="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed font-['Outfit'] font-medium">
-              Ludo Dethroned 5 Way & 4 Way Two Dice is a 5 Way & 4 Way (five-player and four-player), 3D Ludo-style strategy game played with two dice (also widely known and searched as 2 dice, double dice, or 2 dies). Each player has four tokens. The first player to get all four tokens onto their coloured home path wins, and the match ends as soon as someone wins. Think of it as a T20 match rather than a Test match: the match is over once a winner is decided. Matches can include AI opponents.
+              Two complete 3D games—5-Way (5 players) and 4-Way (4 players, featuring a built-in 2-Way 1v1 option inside 4-Way)—played with two dice (2 dice, double dice, or 2 dies). Place all four tokens onto your coloured home path (or use &quot;Gul or Pass?&quot; at Centre Home) to win in fast T20 fashion.
             </p>
           </div>
           <Link
@@ -174,10 +190,7 @@ export const ContentAndFaqSection: React.FC = () => {
               TACTICAL STRATEGY <span className="text-[#FC734D]">COMPENDIUM</span>
             </h2>
             <p className="text-slate-300 text-xs sm:text-sm mt-2.5 leading-relaxed font-['Outfit'] font-medium">
-              Played on a 3D board with 3D tokens and animated 3D dice.
-            </p>
-            <p className="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed font-['Outfit'] font-medium">
-              These tactics follow directly from the rules. The dice decide what is possible on a turn, and your choices decide what you do with it: which token to move, when to capture and when to protect your tokens. Master safe-square pairs, turn-timer pressure, and targeting the match leader.
+              Master Start &amp; Star safe anchors, 2+ Stack Shields (myCount &gt;= otherCount), the Lone Token full-sum rule, Auto-Play turn timers, and Sacrifice &amp; Alliance pressure against the frontrunner.
             </p>
           </div>
           <Link
@@ -206,9 +219,6 @@ export const ContentAndFaqSection: React.FC = () => {
               FREQUENTLY ASKED <span className="text-[#0297DE]">QUESTIONS</span>
             </h2>
             <p className="text-slate-300 text-xs sm:text-sm mt-2.5 leading-relaxed font-['Outfit'] font-medium">
-              Played on a 3D board with 3D tokens and animated 3D dice.
-            </p>
-            <p className="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed font-['Outfit'] font-medium">
               Every question and answer confirmed directly by the game’s creator. Learn about board mechanics, dice rules, capturing, pairs, missed capture penalties, historical origins (from ancient Pachisi to Emperor Akbar), regional names, and multilingual spelling variations.
             </p>
           </div>

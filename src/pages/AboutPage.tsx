@@ -1,14 +1,15 @@
 import React, { useState } from 'react';
-import { UserCheck, Flame, Globe, Crown } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { UserCheck, Flame, Globe, Crown, ArrowRight } from 'lucide-react';
 import { SEO } from '../components/SEO';
 import { RelatedPages } from '../components/RelatedPages';
-import { TOP_15_LANGUAGES, ESSAY_TRANSLATIONS, LanguageOption } from '../data/essayTranslations';
+import { WORLD_20_LANGUAGES, ESSAY_TRANSLATIONS, LanguageOption } from '../data/essayTranslations';
 import { sound } from '../utils/audio';
 
 export const AboutPage: React.FC = () => {
   const [selectedLang, setSelectedLang] = useState<string>('en');
 
-  const currentLangObj: LanguageOption = TOP_15_LANGUAGES.find(l => l.code === selectedLang) || TOP_15_LANGUAGES[0];
+  const currentLangObj: LanguageOption = WORLD_20_LANGUAGES.find(l => l.code === selectedLang) || WORLD_20_LANGUAGES[0];
   const t = ESSAY_TRANSLATIONS[selectedLang] || ESSAY_TRANSLATIONS.en;
   const isRTL = currentLangObj.dir === 'rtl';
 
@@ -43,7 +44,7 @@ export const AboutPage: React.FC = () => {
           </p>
 
           <p className="text-slate-300 font-medium text-sm sm:text-base mt-2 leading-relaxed font-['Outfit'] max-w-3xl mx-auto">
-            The official background, philosophy, and architectural vision behind the world's first 5 Way & 4 Way board game.
+            The official background, philosophy, and architectural vision behind the world's first 3D 5 Way &amp; 4 Way board game with two dice.
           </p>
         </div>
       </div>
@@ -59,11 +60,11 @@ export const AboutPage: React.FC = () => {
         </div>
 
         <p className="relative z-10 text-white text-base sm:text-lg leading-relaxed font-['Outfit'] font-bold">
-          Ludo Dethroned 5 Way & 4 Way Two Dice is a 5 Way & 4 Way (five-player and four-player), 3D Ludo-style strategy game played with two dice, where the first player to get all four tokens onto their coloured home path wins. The game is played on a 3D board with 3D tokens and dice.
+          Ludo Dethroned 5 Way &amp; 4 Way Two Dice brings together two intense 3D Ludo-style strategy games—5-Way (5 players) and 4-Way (4 players, featuring a built-in 2-Way 1v1 option inside 4-Way)—played with two dice, where the first player to place all four tokens onto their coloured home path (or choose Gul or Pass? at Centre Home) wins immediately.
         </p>
 
         <p className="relative z-10 text-slate-300 text-sm sm:text-base leading-relaxed font-['Outfit'] font-medium">
-          The game features 5 Way & 4 Way 3D board layouts with 3D tokens in player colours red, green, yellow, blue and orange, animated 3D dice, a shared open track, and a centre home in the middle.
+          The 5-Way arena hosts five empires (Blue, Orange, Green, Red, and Yellow) across a 64-square outer ring (0–63 open + 5 coloured home squares + 1 Centre Home = 70 total steps), while the 4-Way game supports 4 players (plus the 2-Way option) on a 52-square shared outer ring (0–50 open + 5 coloured home squares + 1 Centre Home = 57 total steps)—powered by 3D tokens with procedural synth voices, animated dual dice, Voice Rooms &amp; Private Whispers, and 20 supported languages.
         </p>
 
         <div className="relative z-10 p-4 rounded-2xl bg-[#05121d]/85 backdrop-blur-sm border border-[#0297DE]/35 font-mono text-xs sm:text-sm text-slate-200 flex flex-wrap items-center justify-between gap-3 shadow-xs">
@@ -71,7 +72,7 @@ export const AboutPage: React.FC = () => {
             Official domain: <strong className="text-[#0297DE]">https://ludodethroned.com</strong>
           </div>
           <div className="text-[#FC734D] font-bold">
-            5 Way & 4 Way • Four tokens each • Two dice (2 dice / double dice / 2 dies)
+            5-Way • 4-Way (incl. 2-Way Option) • 4 Tokens Each • Two Dice
           </div>
         </div>
 
@@ -104,10 +105,10 @@ export const AboutPage: React.FC = () => {
             </span>
             <div>
               <h3 className="text-sm sm:text-base font-black font-['Chakra_Petch'] text-white uppercase tracking-wider">
-                GLOBAL COMPENDIUM • TOP 15 LANGUAGES
+                GLOBAL COMPENDIUM • ALL 20 GAME LANGUAGES
               </h3>
               <p className="text-xs text-slate-400 font-mono font-bold">
-                Read the philosophical essay in your native language
+                Read the philosophical essay in any of our 20 native languages
               </p>
             </div>
           </div>
@@ -116,9 +117,9 @@ export const AboutPage: React.FC = () => {
           </div>
         </div>
 
-        {/* 15 Language Buttons Bar */}
+        {/* 20 Language Buttons Bar */}
         <div className="flex items-center gap-1.5 sm:gap-2 overflow-x-auto pb-2 scrollbar-none">
-          {TOP_15_LANGUAGES.map((lang) => {
+          {WORLD_20_LANGUAGES.map((lang) => {
             const isSelected = lang.code === selectedLang;
             return (
               <button
@@ -163,11 +164,22 @@ export const AboutPage: React.FC = () => {
           <p className="p-4 italic bg-[#05121d]/80 backdrop-blur-sm rounded-xl text-white font-bold border border-[#0297DE]/45">
             {t.part1Body1}
           </p>
-          <p>{t.part1Body2}</p>
           <p className="font-bold text-white text-base sm:text-lg">
             {t.part1Body3}
           </p>
-          <p>{t.part1Body4}</p>
+          <div className="pt-3 border-t border-[#0297DE]/25 flex flex-wrap items-center justify-between gap-4">
+            <p className="text-xs sm:text-sm text-slate-300 font-mono font-bold m-0">
+              Full four-part manifesto, 12 canonical rules &amp; comparative matrix available in all 20 native languages.
+            </p>
+            <Link
+              to="/global-compendium"
+              onClick={() => sound.playClick(500)}
+              className="px-5 py-2.5 rounded-xl bg-[#0297DE] hover:bg-[#0284c7] text-white font-['Chakra_Petch'] font-black text-xs sm:text-sm uppercase tracking-wider no-underline inline-flex items-center gap-2 transition-all"
+            >
+              <span>Read Full Global Compendium</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
         </div>
       </article>
 

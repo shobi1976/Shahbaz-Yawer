@@ -22,8 +22,8 @@ export const GameArenaPage: React.FC<GameArenaPageProps> = ({ mode }) => {
     : 'Ludo Dethroned 4 Way Two Dice Arena | Official 3D Ludo-style strategy game';
 
   const pageDescription = is5Way
-    ? 'Official 5 Way game page for Ludo Dethroned 5 Way & 4 Way Two Dice, a five-player 3D Ludo-style strategy game with 3D tokens, animated 3D dice, Lucky 7, pairs, and compulsory captures.'
-    : 'Official 4 Way game page for Ludo Dethroned 5 Way & 4 Way Two Dice, a four-player 3D Ludo-style strategy game with 3D tokens, animated 3D dice, Lucky 7, pairs, and compulsory captures.';
+    ? 'Official 5 Way game page for Ludo Dethroned 5 Way & 4 Way Two Dice, a five-player 3D Ludo-style strategy game with 3D tokens, animated 3D dice, Start & Star safe squares, Stack shields, Gul or Pass?, Lucky 7, and compulsory captures.'
+    : 'Official 4 Way game page (with built-in 2-Way 1v1 option) for Ludo Dethroned 5 Way & 4 Way Two Dice, a four-player 3D Ludo-style strategy game with 3D tokens, animated 3D dice, Start & Star safe squares, Stack shields, Gul or Pass?, Lucky 7, and compulsory captures.';
 
   const canonicalPath = is5Way ? '/play-5-way' : '/play-4-way';
 
@@ -36,10 +36,10 @@ export const GameArenaPage: React.FC<GameArenaPageProps> = ({ mode }) => {
         { name: 'YELLOW WING', classes: 'bg-amber-400/20 border-amber-400/80 text-amber-200' },
       ]
     : [
-        { name: 'BLUE WING', classes: 'bg-blue-500/20 border-blue-400/75 text-blue-200' },
-        { name: 'GREEN WING', classes: 'bg-emerald-500/20 border-emerald-400/75 text-emerald-200' },
         { name: 'RED WING', classes: 'bg-rose-500/20 border-rose-400/75 text-rose-200' },
+        { name: 'GREEN WING', classes: 'bg-emerald-500/20 border-emerald-400/75 text-emerald-200' },
         { name: 'YELLOW WING', classes: 'bg-amber-400/20 border-amber-400/80 text-amber-200' },
+        { name: 'BLUE / CYAN WING', classes: 'bg-blue-500/20 border-blue-400/75 text-blue-200' },
       ];
 
   return (
@@ -123,8 +123,8 @@ export const GameArenaPage: React.FC<GameArenaPageProps> = ({ mode }) => {
 
           <p className="text-slate-300 font-medium text-xs sm:text-sm mt-2 leading-relaxed font-['Outfit'] max-w-3xl mx-auto">
             {is5Way
-              ? 'Five players compete with four tokens each across Red, Green, Yellow, Blue, and Orange wings using two dice. Get all four of your tokens onto your coloured home path before anyone else does.'
-              : 'Four players compete with four tokens each across Blue, Green, Red, and Yellow wings using two dice. Get all four of your tokens onto your coloured home path before anyone else does.'}
+              ? 'Five players compete clockwise across Blue, Orange, Green, Red, and Yellow wings on a 64-square outer ring (70 total steps) using two dice. Get all four tokens onto your coloured home path (or choose Gul or Pass? at 69) before anyone else.'
+              : 'Four players compete clockwise across Red, Green, Yellow, and Blue/Cyan wings (with a built-in 2-Way 1v1 option pitting Green vs Blue/Cyan) on a 52-square outer track (57 total steps) using two dice. Get all four tokens onto your coloured home path (or choose Gul or Pass? at 56) before anyone else.'}
           </p>
         </div>
       </div>
@@ -175,29 +175,29 @@ export const GameArenaPage: React.FC<GameArenaPageProps> = ({ mode }) => {
 
           <p className="text-slate-300 font-medium text-sm sm:text-base font-['Outfit'] leading-relaxed">
             {is5Way
-              ? 'This dedicated 5 Way page is ready to host your five-player 3D game. Once your 5 Way game files or embed package are attached here, the interactive 3D board, 3D tokens, and animated 3D dice will launch directly in this stage.'
-              : 'This dedicated 4 Way page is ready to host your four-player 3D game. Once your 4 Way game files or embed package are attached here, the interactive 3D board, 3D tokens, and animated 3D dice will launch directly in this stage.'}
+              ? 'This dedicated 5-Way arena is configured for 5-player 3D combat with two dice, Double-Tap Combined Sprint & 3-case Full-Roll Guard, Start & Star safe squares, myCount >= otherCount Stack shields, 5-Way sequential compulsory captures, 4-roll cooldown Lucky Wish, Gul or Pass?, and Auto-Play timers.'
+              : 'This dedicated 4-Way arena (including the built-in 2-Way 1v1 Green vs Blue/Cyan duel) is configured for 3D combat with two dice, Double-Tap Combined Sprint & 3-case Full-Roll Guard, Start & Star safe squares, myCount >= otherCount Stack shields, sequential compulsory captures, 4-roll cooldown Lucky Wish, Gul or Pass?, and Auto-Play timers.'}
           </p>
 
           <div className="pt-2 flex flex-wrap items-center justify-center gap-2.5 text-xs font-mono font-bold text-slate-200">
             <span className="px-3 py-1.5 rounded-xl bg-[#05121d]/85 border border-[#0297DE]/35 flex items-center gap-1.5">
               <Dices className="w-3.5 h-3.5 text-[#0297DE]" />
-              <span>Two Dice Split Move</span>
+              <span>Double-Tap Sprint &amp; Full-Roll Guard</span>
             </span>
             <span className="px-3 py-1.5 rounded-xl bg-[#05121d]/85 border border-[#0297DE]/35 flex items-center gap-1.5">
               <Sparkles className="w-3.5 h-3.5 text-[#0297DE]" />
-              <span>Lucky 7 & Pairs</span>
+              <span>Start+Star Safe • Stacks • 4-Roll Wish</span>
             </span>
             <span className="px-3 py-1.5 rounded-xl bg-[#05121d]/85 border border-[#0297DE]/35 flex items-center gap-1.5">
               <ShieldAlert className="w-3.5 h-3.5 text-[#FC734D]" />
-              <span>Compulsory Capture</span>
+              <span>Sequential Capture &amp; Auto-Play</span>
             </span>
           </div>
         </div>
 
         {/* Stage Footer */}
         <div className="relative z-10 pt-4 border-t border-[#0297DE]/25 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs font-mono font-bold text-slate-400">
-          <span>{is5Way ? '5 Players • 4 Tokens Each • 2 Dice' : '4 Players • 4 Tokens Each • 2 Dice'}</span>
+          <span>{is5Way ? '5 Players • 64-Square Ring • 2 Dice' : '4 Players (+ 2-Way Option) • 52-Square Track • 2 Dice'}</span>
           <span>12 Canonical Rules Active</span>
         </div>
       </div>

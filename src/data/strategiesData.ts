@@ -13,7 +13,7 @@ export const STRATEGIES_DATA: StrategySection[] = [
     number: '6.1',
     title: 'Learn the safe places',
     content: [
-      'Star squares, your coloured home path and your base are safe. A token on a star square cannot be captured, so use star squares as safe stops while you travel. Once a token reaches your coloured home path, it cannot be captured there.'
+      'Start squares, star squares, your coloured home path, centre home, and your base are all safe. A token on a start square or star square cannot be captured, so use both as safe stops while you travel. Once a token reaches your coloured home path, it cannot be captured there—unless that token itself triggers a Missed Capture Penalty by dodging an open-track capture!'
     ]
   },
   {
@@ -21,51 +21,52 @@ export const STRATEGIES_DATA: StrategySection[] = [
     number: '6.2',
     title: 'The opening: get tokens out',
     content: [
-      'You need a 6 to leave base. With two dice, the chance that at least one die shows a 6 is 11 in 36, about 31%, on any roll. Rolling 6+6 also gives you an extra turn. Waiting with all four tokens in base wastes turns, so bring a token out when you can. Remember that a token on the open track means Lucky 7 will not work for you (see 6.10).'
+      'You need a 6 to leave base (or Lucky 7 when 0 tokens are on the open track and at least 1 token is in base). With two dice, the chance that at least one die shows a 6 is 11 in 36, about 31%, on any roll. Rolling 6+6 also gives you an unlimited extra turn. Remember that leaving a token on the open track disables Lucky 7 until your open track is empty again (see 6.10).'
     ]
   },
   {
     id: 'using-two-dice-well',
     number: '6.3',
-    title: 'Using two dice well',
+    title: 'Using two dice, Double-Tap Sprint & Full-Roll Guard',
     content: [],
     bulletPoints: [
-      'Combine both dice on one token to travel far, or to hit a target at the total distance.',
-      'Split the dice to advance two tokens, or to use one die for a capture and the other for safety.',
-      'Before you decide, list every option: the first die, the second die and the total.'
+      'With 2+ active tokens on track, move one die at a time—OR double-tap an eligible on-path token when both dice remain unspent for a Combined Double-Die Sprint (<= 56 in 4-Way / <= 69 in 5-Way).',
+      'Full-Roll Entry & Win Guard (3 Cases): A single die cannot enter your coloured home path, reach Centre Home, or win while the second die remains unspent for (1) a Lone Active Runner, (2) a Final 4th Outside Runner with 3 inside (e.g., 6+4 or 6+2 six steps out must spend 4/2 inside first or use combined total), or (3) a Dead Remaining Die.',
+      'Before moving, scan all four options: Die 1, Die 2, Combined Sprint (Double-Tap or Lone/4th Outside total), and 2-token pair captures.'
     ]
   },
   {
     id: 'scan-for-captures',
     number: '6.4',
-    title: 'Always scan for captures first',
+    title: 'Always scan sequential & mid-turn captures first',
     content: [
-      'Capturing is compulsory, so check every turn for these four options: a capture with the first die, a capture with the second die, a capture with the total, and a pair capture with two of your tokens. Missing one can cost you a token. This habit is the most valuable one in the game.'
+      'Capturing on non-safe open squares is compulsory across single-die, 2-die total (final square only), and 2-token pair captures (myCount >= otherCount). Under the 5-Way rule, if 2 sequential single-die captures exist, BOTH 2 are required even if a pair/total option exists; moving Die 1 into capture range for Die 2 also unlocks a mid-turn obligation. Missing your quota sends non-capturing option tokens back to base (even if dodging onto the home path). Match 1–3 give free warnings; Match 4+ offers 2x Ad Penalty Saves.'
     ]
   },
   {
     id: 'choosing-what-to-capture',
     number: '6.5',
-    title: 'Choosing what to capture',
+    title: 'Choosing what to capture (and Local 1x Shield)',
     content: [
-      'When the rules let you choose between captures, prefer these targets in order:',
-      'Every capture also gives you a reroll, so a capture that sets up another one is especially good.'
+      'When 1 capture satisfies the quota across competing options (no 2-sequential capture path exists), prefer these targets in order:',
+      'Every capture clears all opponent tokens of that colour on the square and gives you 1 reroll. Note: in Local / VS Bot modes only, a human victim holds a once-per-match 1x Save Token Shield Ad!'
     ],
     numberedList: [
       'The leader’s token.',
       'The opponent token that has travelled furthest.',
-      'A token that threatens your own tokens.'
+      'A token that threatens your own exposed tokens.'
     ]
   },
   {
     id: 'defence',
     number: '6.6',
-    title: 'Defence',
+    title: 'Defence: Stacks, Start & Star Squares',
     content: [],
     bulletPoints: [
-      'On an ordinary stretch of track, an opponent token up to 12 squares behind yours can reach it with one roll, because the total of two dice is at most 12. Squares close in front of an opponent’s token are the riskiest, because a single die or the total can reach them.',
-      'A pair is safe from a single token, but two opponent tokens can capture it by landing together. Do not leave a pair where two opponent tokens can both reach it.',
-      'When a lone token is under threat, move it to a star square or onto your coloured home path if you can.'
+      'On non-safe stretches of track, an opponent token up to 12 squares behind yours can reach it in one roll (max 6+6 = 12). Squares 1–6 ahead are highest risk.',
+      'Stack 2, 3, or 4 friendly tokens on a square to form a shield. A lone opponent cannot capture a 2+ stack—capturing requires myCount >= otherCount (matching or outnumbering defenders).',
+      'Beware splitting a stack: moving 1 token leaves partner(s) stationary on that square. Leaving a lone token exposed near rivals can invite an easy capture.',
+      'Stop on Start squares, Star squares, or move onto your coloured home path whenever possible.'
     ]
   },
   {
@@ -74,22 +75,21 @@ export const STRATEGIES_DATA: StrategySection[] = [
     title: 'If you are the leader',
     content: [],
     bulletPoints: [
-      'Only your tokens on the open track can be captured. Star squares and your coloured home path are safe.',
-      'Move tokens in pairs where you can, stop on star squares, and get tokens onto your coloured home path quickly.',
-      'Expect pressure. AI opponents are designed to go after the leader.',
-      'Do not skip captures yourself. The penalty sends a token back to base.'
+      'Only your tokens on non-safe open squares can be captured. Start squares, star squares, and your coloured home path are safe.',
+      'Travel in stacks of 2+ where possible, hop from Start/Star square to Star square, and rush tokens onto your coloured home path.',
+      'Expect heavy pressure: once you reach ~75%–80% progress with 2+ advancing tokens, both AI and human rivals unite temporarily to block or ambush your front runners.',
+      'Do not skip compulsory captures—even stepping into your coloured home path will send a dodging token back to base.'
     ]
   },
   {
     id: 'if-you-are-behind',
     number: '6.8',
-    title: 'If you are behind: beating the leader',
+    title: 'Sacrifice & Temporary Alliance Against the Leader',
     content: [],
     bulletPoints: [
-      'Only the leader’s tokens on the open track can be captured.',
-      'Every capture gives a reroll, so one hit can lead to another.',
-      'You do not need to be the closest player. Any trailing player can make the hit.',
-      'Set up captures for each other. AI opponents do this on purpose: when a player is close to winning, trailing players may place a token in front of another trailing player. That player captures it, gets a reroll, and may use the reroll to hit the leader. The sacrificed token goes back to base, so this is only worth doing when it creates a real chance to hit the leader.'
+      'No permanent teams exist—but when any rival hits ~75%–80% progress with 2+ advancing tokens, temporary pressure is essential.',
+      'Any trailing player can strike the leader, and every capture awards an immediate reroll.',
+      'Sacrifice & Alliance: Trailing players (and AI) may intentionally position a token so a temporary ally captures it to gain a reroll and hit the leader right ahead. Only sacrifice when it creates a real strike on the frontrunner.'
     ]
   },
   {
@@ -97,12 +97,12 @@ export const STRATEGIES_DATA: StrategySection[] = [
     number: '6.9',
     title: 'Using the Missed Capture Penalty on purpose',
     content: [
-      'Rule 7 sends a token back to base if it could have captured and did not. Experienced players sometimes accept that penalty deliberately, for two reasons:',
-      'The cost is the progress that token had made. The dice maths shows the gain is modest. With all your tokens in base, a 6 on either die gets a token out about 31% of the time (11 in 36). With Lucky 7, a 6 or a total of 7 gets a token out about 42% of the time (15 in 36). Do this when the token has little progress to lose, or when stopping the leader matters more than your own race.'
+      'Rule 7 sends any candidate token back to base if captures made fail to meet the required quota. Experienced players occasionally accept that penalty intentionally for two tactical reasons:',
+      'Use this only when the sacrificed token has little progress to lose, or when intercepting the leader outweighs your current track position.'
     ],
     bulletPoints: [
-      'To re-enter behind the leader. If the leader’s coloured home path starts next to your base, a token sent back to base can come out later behind the leader and chase him. You need a 6 to bring it out.',
-      'To clear the open track. Lucky 7 only works when none of your tokens are on the open track. Sending your last token on the track back to base can set up Lucky 7.'
+      'To re-enter behind the leader. Because Start squares are adjacent to rival paths, returning to base can reposition you behind a fleeing leader once you roll a 6.',
+      'To clear the open track for Lucky 7. Lucky 7 requires 0 tokens on the open track AND at least 1 token still in base.'
     ]
   },
   {
@@ -111,38 +111,34 @@ export const STRATEGIES_DATA: StrategySection[] = [
     title: 'Planning for Lucky 7',
     content: [],
     bulletPoints: [
-      'A total of 7 comes up 6 times in 36, about 17% of rolls.',
-      'It only works when none of your tokens are on the open track.',
-      'It counts as 6+6 and gives you an extra turn, which is a big swing when you are starting from base.',
-      'Do not empty the open track only to chase a 7 unless the cost is low.'
+      'Lucky 7 triggers ONLY when you have 0 tokens on the open track AND at least 1 token still in base.',
+      'Any roll totaling 7 (1+6, 2+5, 3+4) hits 6 times in 36 (~17%) and converts immediately into 6+6 + Extra Turn.',
+      'If no tokens remain in base (all 4 are already on your coloured home path or in centre home), Lucky 7 no longer applies.'
     ]
   },
   {
     id: 'choosing-wish-numbers',
     number: '6.11',
-    title: 'Choosing your Lucky Wish numbers',
+    title: 'Timing your 4-roll Lucky Wish',
     content: [
-      'You choose before the match, so pick numbers that stay useful.'
+      'Lucky Wish is optional by default (no wish until chosen; any pair except 6+6). Setting or changing it triggers a 4-normal-roll cooldown before the Golden Star ✨ unlocks for a once-per-match Rewarded Ad roll.'
     ],
     bulletPoints: [
-      'Include a 6 if you want a guaranteed way out of base.',
-      'Two numbers that total 7 (6 and 1, 5 and 2, or 4 and 3) trigger Lucky 7 when none of your tokens are on the open track.',
-      '6 and 6 is not allowed.',
-      'You can use the wish on any turn, but only once. A player who uses it early wastes it. A wise player keeps it for the turn that wins the match or stops the winner, such as a capture on the leader or getting the last token onto the coloured home path.'
+      'Set your Wish early so the 4-roll cooldown clears before the critical late-game race.',
+      'Two numbers totaling 7 (6+1, 5+2, or 4+3) trigger Lucky 7 when 0 tokens are on the open track and at least 1 token is in base.',
+      'Once unlocked, save your Golden Star for crossing onto your coloured home path, using "Gul or Pass?", or striking the leader.'
     ]
   },
   {
     id: 'the-endgame',
     number: '6.12',
-    title: 'The endgame',
+    title: 'The endgame, 4th-Token Guard & "Gul or Pass?"',
     content: [],
     bulletPoints: [
-      'You win with all four tokens on your coloured home path. You do not need the centre.',
-      'Your last tokens on the open track are your only weak points. Use star squares as stops where you can.',
-      'The centre home gives an extra turn but needs an exact roll, so do not waste turns chasing it.',
-      'Keep checking for compulsory captures. A penalty near the end can cost a token’s whole journey.',
-      'The match ends the moment someone wins. If you cannot win, stopping the leader is worth more than a small gain in your own race.',
-      'If you can neither win nor stop the leader, your progress percentage decides your ranking, so keep your tokens moving.'
+      'You win the instant all 4 tokens reach your coloured home path (or centre home) without leaving an unspent, unusable die behind.',
+      'With 3 tokens inside and your 4th outside runner approaching Centre Home (e.g., 6 steps out with 6+4 or 6+2), keep an inner token off Centre Home so it can spend the 4 or 2 first.',
+      'When only 1 active runner reaches Centre Home (56 in 4-Way / 69 in 5-Way) on the full roll, "Gul or Pass?" lets you choose: GUL to finish in centre home + earn a Bonus Turn, or PASS to hold your token safely on its coloured home path and pass your turn. With 2+ active tokens on track, GUL enters directly.',
+      'Always verify compulsory captures near your home entrance—dodging onto the coloured home path still triggers the penalty!'
     ]
   },
   {
@@ -150,13 +146,13 @@ export const STRATEGIES_DATA: StrategySection[] = [
     number: '6.13',
     title: 'Choosing a turn timer',
     content: [
-      'The room host chooses the timer. When it is on and your time runs out, your turn passes to the next player.'
+      'The room host sets the optional timer before starting. If the active timer hits 0, the game automatically plays your turn (and auto-PASSes any open "Gul or Pass?" prompt).'
     ],
     bulletPoints: [
-      '60 seconds: fast pace.',
-      '90 seconds: a middle setting.',
-      '120 seconds: more time to think.',
-      'Off: a relaxed game.'
+      '60 seconds: rapid blitz.',
+      '90 seconds: balanced competitive pace.',
+      '120 seconds: deep tactical planning.',
+      'Off: relaxed untimed matches.'
     ]
   },
   {
@@ -165,12 +161,11 @@ export const STRATEGIES_DATA: StrategySection[] = [
     title: 'Common mistakes',
     content: [],
     bulletPoints: [
-      'Forgetting to check for captures.',
-      'Leaving a lone token close in front of an opponent’s token when a safe option exists.',
-      'Using the Lucky Wish too early.',
-      'Ignoring the leader until it is too late.',
-      'Emptying the open track for Lucky 7 and losing more than you gain.',
-      'Parking a pair where two opponent tokens can both reach it.'
+      'Missing 2 sequential single-die captures or mid-turn unlocked captures after Die 1 (even when slipping onto the coloured home path!).',
+      'Parking 3 tokens inside Centre Home (Gul) too early and hitting a Final 4th Outside Runner Win Guard deadlock on 6+4 or 6+2.',
+      'Forgetting the 3-case Full-Roll Entry & Win Guard blocks single-die home entry when the second die remains dead.',
+      'Changing Lucky Wish mid-match and accidentally resetting its 4-normal-roll cooldown countdown.',
+      'Letting the timer expire during a "Gul or Pass?" prompt when you wanted the GUL bonus turn (timeout auto-PASSes).'
     ]
   },
   {
@@ -179,11 +174,11 @@ export const STRATEGIES_DATA: StrategySection[] = [
     title: 'Quick decision guide',
     content: [],
     bulletPoints: [
-      'Can I capture? Then I must.',
-      'Do I have several captures to choose from? Take the leader’s token.',
-      'Is one of my tokens close in front of an opponent’s token? Move it to safety or onto a star square.',
-      'Is someone close to winning? Hunt their tokens on the open track.',
-      'Are none of my tokens on the open track? A total of 7 will count as 6+6.'
+      '2 sequential single-die captures exist? Take BOTH first; otherwise fulfill 1 capture and watch Die 2 mid-turn unlocks.',
+      '2+ active tokens & both dice unspent? Split tactically or double-tap an on-path runner for a Combined Sprint.',
+      '3 tokens inside home path? Keep one off Centre Home until your 4th runner clears the Full-Roll Win Guard.',
+      'Rival at ~75%–80%? Shift into Sacrifice & Alliance mode to stall them!',
+      '0 tokens on open track and ≥1 in base? Aim for Lucky 7 (1+6, 2+5, 3+4 → 6+6 + Extra Turn).'
     ]
   },
   {
@@ -191,7 +186,7 @@ export const STRATEGIES_DATA: StrategySection[] = [
     number: '6.16',
     title: 'Think T20, not Test',
     content: [
-      'A Test match runs until everyone has finished. This game is a T20: it ends the moment someone wins. That changes how you play. Do not wait for a perfect position. Once a rival gets close, every turn should be about stopping them, because there is nothing left to play for after they win. And if you cannot win, your progress percentage decides your rank.'
+      'Whether you play the 5-Way warzone (Blue→Orange→Green→Red→Yellow) or the 4-Way / 2-Way duel (Red→Green→Yellow→Blue, or Green vs Blue), the match ends the immediate second one player completes all 4 tokens onto their coloured home path. There is no waiting around for last place—every surviving player is ranked by progress percentage, so hunt the leader and strike every turn.'
     ]
   }
 ];

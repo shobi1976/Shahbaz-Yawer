@@ -2,7 +2,6 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUp } from 'lucide-react';
 import { sound } from '../utils/audio';
-import { DeveloperDispatch } from './DeveloperDispatch';
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -12,10 +11,7 @@ export const Footer: React.FC = () => {
 
   return (
     <footer className="cv-auto relative z-10 border-t border-[#0297DE]/30 bg-[#02070A]/88 backdrop-blur-xl pt-12 pb-12 px-4 sm:px-6 lg:px-8">
-      {/* Official Developer Dispatch #01 Manifesto */}
-      <DeveloperDispatch />
-
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 pt-6">
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 pt-2">
         {/* Brand Info */}
         <div className="text-center md:text-left space-y-2">
           <div className="font-['Chakra_Petch'] font-black text-2xl text-white tracking-wider flex flex-wrap items-center justify-center md:justify-start gap-2.5">
@@ -91,6 +87,14 @@ export const Footer: React.FC = () => {
           FAQ
         </Link>
         <span className="text-[#0297DE]/40">•</span>
+        <Link to="/parcheesi-2-dice-rules" onClick={() => sound.playClick(400)} className="hover:text-[#0297DE] transition-colors">
+          Parcheesi 2-Dice
+        </Link>
+        <span className="text-[#0297DE]/40">•</span>
+        <Link to="/parchis-online-dos-dados" onClick={() => sound.playClick(400)} className="hover:text-[#FC734D] transition-colors">
+          Parchís Dos Dados
+        </Link>
+        <span className="text-[#0297DE]/40">•</span>
         <Link to="/about" onClick={() => sound.playClick(400)} className="hover:text-[#0297DE] transition-colors">
           About
         </Link>
@@ -107,7 +111,7 @@ export const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto mt-6 pt-6 border-t border-[#0297DE]/25 flex flex-col sm:flex-row items-center justify-between text-xs font-mono font-bold text-slate-400">
         <div>© {new Date().getFullYear()} LUDO DETHRONED 5 WAY & 4 WAY TWO DICE. ALL RIGHTS RESERVED.</div>
         <div className="mt-2 sm:mt-0 flex gap-4 text-[#0297DE] font-black">
-          <span>5 WAY & 4 WAY</span>
+          <span>5-WAY &amp; 4-WAY (2-WAY OPTION)</span>
           <span className="text-[#FC734D]">•</span>
           <span>12 CANONICAL RULES</span>
         </div>

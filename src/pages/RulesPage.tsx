@@ -3,6 +3,8 @@ import { ShieldAlert } from 'lucide-react';
 import { SEO } from '../components/SEO';
 import { RuleCardGrid } from '../components/RuleCardGrid';
 import { RelatedPages } from '../components/RelatedPages';
+import { VideoGuideCard } from '../components/VideoGuideCard';
+import { VIDEO_GUIDES } from '../data/videoGuides';
 import { RuleCard } from '../types';
 
 interface RulesPageProps {
@@ -41,6 +43,9 @@ export const RulesPage: React.FC<RulesPageProps> = ({ onHoverRule, onSelectRule 
           </p>
         </div>
       </div>
+
+      {/* Video Rulebook Showcase / YouTube Slot */}
+      <VideoGuideCard entry={VIDEO_GUIDES.rules} />
 
       {/* The 12 Interactive Rule Cards */}
       <RuleCardGrid

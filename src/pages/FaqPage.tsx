@@ -22,39 +22,35 @@ export const FaqPage: React.FC = () => {
     return ['All', ...categories];
   }, []);
 
-  // Ensure FAQPage structured data matches visible page FAQs word-for-word with zero non-page questions
+  // Attach FAQPage structured data exclusively while viewing /faq and remove it on unmount
   useEffect(() => {
-    const scriptEl = document.getElementById('site-jsonld-graph');
-    if (!scriptEl || !scriptEl.textContent) return;
-    try {
-      const parsed = JSON.parse(scriptEl.textContent);
-      if (parsed && Array.isArray(parsed['@graph'])) {
-        const mainEntity = CANONICAL_FAQS.map((item) => ({
-          '@type': 'Question',
-          name: item.q,
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: item.a,
-          },
-        }));
-        const faqNodeIndex = parsed['@graph'].findIndex(
-          (node: Record<string, unknown>) => node['@type'] === 'FAQPage'
-        );
-        const updatedFaqNode = {
-          '@type': 'FAQPage',
-          '@id': 'https://ludodethroned.com/faq#faq',
-          mainEntity,
-        };
-        if (faqNodeIndex >= 0) {
-          parsed['@graph'][faqNodeIndex] = updatedFaqNode;
-        } else {
-          parsed['@graph'].push(updatedFaqNode);
-        }
-        scriptEl.textContent = JSON.stringify(parsed);
-      }
-    } catch {
-      // Ignore malformed JSON-LD parse errors
+    const schemaData = {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      '@id': 'https://ludodethroned.com/faq#faq',
+      mainEntity: CANONICAL_FAQS.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a,
+        },
+      })),
+    };
+
+    let scriptEl = document.getElementById('faq-jsonld-schema') as HTMLScriptElement | null;
+    if (!scriptEl) {
+      scriptEl = document.createElement('script');
+      scriptEl.id = 'faq-jsonld-schema';
+      scriptEl.type = 'application/ld+json';
+      document.head.appendChild(scriptEl);
     }
+    scriptEl.textContent = JSON.stringify(schemaData);
+
+    return () => {
+      const existing = document.getElementById('faq-jsonld-schema');
+      if (existing) existing.remove();
+    };
   }, []);
 
   const filteredFaqs = useMemo(() => {

@@ -3,11 +3,16 @@ User-agent: *
 Allow: /
 Allow: /play-4-way
 Allow: /play-5-way
+Allow: /start-here
+Allow: /not-traditional-ludo
 Allow: /how-to-play
 Allow: /rules
 Allow: /strategies
 Allow: /global-compendium
+Allow: /global-compendium/
 Allow: /faq
+Allow: /parcheesi-2-dice-rules
+Allow: /parchis-online-dos-dados
 Allow: /about
 Allow: /contact
 Allow: /privacy

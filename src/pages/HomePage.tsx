@@ -1,4 +1,4 @@
-import React, { lazy } from 'react';
+import React, { lazy, useState } from 'react';
 import { HeroSection } from '../components/HeroSection';
 import { DeferredSection } from '../components/DeferredSection';
 import { SEO } from '../components/SEO';
@@ -12,6 +12,9 @@ const FeaturesHub = lazy(() =>
 );
 const ContentAndFaqSection = lazy(() =>
   import('../components/ContentAndFaqSection').then((m) => ({ default: m.ContentAndFaqSection }))
+);
+const DeveloperDispatch = lazy(() =>
+  import('../components/DeveloperDispatch').then((m) => ({ default: m.DeveloperDispatch }))
 );
 
 interface HomePageProps {
@@ -31,6 +34,8 @@ export const HomePage: React.FC<HomePageProps> = ({
   onExitClick,
   onRuleJump,
 }) => {
+  const [selectedLang, setSelectedLang] = useState<string>('en');
+
   return (
     <>
       <SEO
@@ -62,7 +67,14 @@ export const HomePage: React.FC<HomePageProps> = ({
 
         {/* 4. Global Compendium, Essay & FAQ Teasers — Lazy-loaded & mounted near viewport */}
         <DeferredSection id="faq-section" minHeightClass="min-h-[540px]">
-          <ContentAndFaqSection />
+          <ContentAndFaqSection selectedLang={selectedLang} onSelectLang={setSelectedLang} />
+        </DeferredSection>
+
+        {/* 5. Official Developer Dispatch #01 (Synced with 20-Language Selector) */}
+        <DeferredSection minHeightClass="min-h-[220px]">
+          <div className="px-4 sm:px-6 lg:px-8">
+            <DeveloperDispatch selectedLang={selectedLang} onSelectLang={setSelectedLang} />
+          </div>
         </DeferredSection>
       </main>
     </>

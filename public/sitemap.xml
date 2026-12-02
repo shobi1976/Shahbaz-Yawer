@@ -1,81 +1,723 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+  xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+>
   <url>
     <loc>https://ludodethroned.com/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ludodethroned.com/assets/aistudio/ludo_dethroned_transparent_fixed_5330ff6c.png</image:loc>
+      <image:title>Ludo Dethroned 5 Way &amp; 4 Way Two Dice Official Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ludodethroned.com/neon_flame_dice_bg.jpg</image:loc>
+      <image:title>Ludo Dethroned 3D Dual Dice Neon Arena</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://ludodethroned.com/neon_flame_dice_bg.jpg</video:thumbnail_loc>
+      <video:title>Ludo Dethroned 5 Way &amp; 4 Way Two Dice — 3D Arena Intro</video:title>
+      <video:description>Animated 3D two-dice showcase for Ludo Dethroned 5 Way (5 players) and 4 Way (4 players with 2-Way 1v1 option).</video:description>
+      <video:content_loc>https://ludodethroned.com/neon_ludo_bg.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+    </video:video>
   </url>
+
   <url>
     <loc>https://ludodethroned.com/play-4-way</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://ludodethroned.com/ludo_celebration_sequence.jpg</image:loc>
+      <image:title>Ludo Dethroned 4 Way &amp; 2 Way Two Dice 3D Board</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://ludodethroned.com/ludo_celebration_sequence.jpg</video:thumbnail_loc>
+      <video:title>Ludo Dethroned 4 Way &amp; 2 Way Arena Showcase</video:title>
+      <video:description>Fast T20 matches on the 52-square 4-Way &amp; 2-Way 3D Ludo arena with dual dice and voice rooms.</video:description>
+      <video:content_loc>https://ludodethroned.com/ludo_celebration_sequence.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+    </video:video>
   </url>
+
   <url>
     <loc>https://ludodethroned.com/play-5-way</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://ludodethroned.com/card_how_to_play_pentagon_dice.webp</image:loc>
+      <image:title>Ludo Dethroned 5 Way Two Dice Pentagon Board</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://ludodethroned.com/ludo_celebration_sequence.jpg</video:thumbnail_loc>
+      <video:title>Ludo Dethroned 5 Way Two Dice Arena Showcase</video:title>
+      <video:description>Five-player 3D Ludo warfare across a 64-square outer track with dual dice, WebRTC voice chat, and anti-leader alliances.</video:description>
+      <video:content_loc>https://ludodethroned.com/ludo_celebration_sequence.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+    </video:video>
   </url>
+
   <url>
     <loc>https://ludodethroned.com/start-here</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
+
   <url>
     <loc>https://ludodethroned.com/not-traditional-ludo</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
+
   <url>
     <loc>https://ludodethroned.com/how-to-play</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://ludodethroned.com/ludo_friends_table.jpg</image:loc>
+      <image:title>How to Play Ludo Dethroned 5 Way &amp; 4 Way Two Dice</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://ludodethroned.com/ludo_friends_table.jpg</video:thumbnail_loc>
+      <video:title>How to Play Ludo Dethroned 5 Way &amp; 4 Way Two Dice (3D Walkthrough)</video:title>
+      <video:description>Watch how two dice, Lone Token full-sum movement, Start &amp; Star safe squares, Stack shields, Gul or Pass?, and Lucky 7 play out in Ludo Dethroned.</video:description>
+      <video:content_loc>https://ludodethroned.com/ludo_friends_table.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+    </video:video>
   </url>
+
   <url>
     <loc>https://ludodethroned.com/rules</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://ludodethroned.com/royal_ladder_crown_climb.jpg</image:loc>
+      <image:title>12 Canonical Rules of Ludo Dethroned 5 Way &amp; 4 Way Two Dice</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://ludodethroned.com/royal_ladder_crown_climb.jpg</video:thumbnail_loc>
+      <video:title>The 12 Canonical Rules of Ludo Dethroned 5 Way &amp; 4 Way Two Dice</video:title>
+      <video:description>Visual breakdown of 5-Way (70 steps) vs 4-Way/2-Way (57 steps), unlimited double sixes, compulsory capture penalty, and stopping the frontrunner.</video:description>
+      <video:content_loc>https://ludodethroned.com/royal_ladder_crown_climb.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+    </video:video>
   </url>
+
   <url>
     <loc>https://ludodethroned.com/strategies</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ludodethroned.com/ludo_sky_ladder.jpg</image:loc>
+      <image:title>Ludo Dethroned Anti-Leader Strategy &amp; Stack Shields</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://ludodethroned.com/ludo_sky_ladder.jpg</video:thumbnail_loc>
+      <video:title>Anti-Leader Alliances, Stack Shields &amp; Dual-Dice Strategy in 3D Ludo</video:title>
+      <video:description>Learn when to build 2+ friendly shields, dodge missed-capture penalties, and coordinate pressure against the match leader.</video:description>
+      <video:content_loc>https://ludodethroned.com/ludo_sky_ladder.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+    </video:video>
   </url>
-  <url>
-    <loc>https://ludodethroned.com/global-compendium</loc>
-    <lastmod>2026-11-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
+
   <url>
     <loc>https://ludodethroned.com/faq</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
+
+  <url>
+    <loc>https://ludodethroned.com/parcheesi-2-dice-rules</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/parcheesi-2-dice-rules" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/parchis-online-dos-dados" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/parcheesi-2-dice-rules" />
+  </url>
+
+  <url>
+    <loc>https://ludodethroned.com/parchis-online-dos-dados</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/parcheesi-2-dice-rules" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/parchis-online-dos-dados" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/parcheesi-2-dice-rules" />
+  </url>
+
   <url>
     <loc>https://ludodethroned.com/about</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.70</priority>
+    <priority>0.75</priority>
   </url>
+
   <url>
     <loc>https://ludodethroned.com/contact</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
   </url>
+
   <url>
     <loc>https://ludodethroned.com/privacy</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.50</priority>
+  </url>
+
+  <!-- 20 Multilingual Compendium Editions with Reciprocal Hreflang Cluster -->
+  <url>
+    <loc>https://ludodethroned.com/global-compendium</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/ur</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/hi</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/ar</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/es</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/fr</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/de</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/pt</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/ru</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/zh</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/ja</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/tr</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/fa</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/bn</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/id</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/vi</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/ko</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/it</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/ta</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
+  </url>
+  <url>
+    <loc>https://ludodethroned.com/global-compendium/te</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludodethroned.com/global-compendium" />
+    <xhtml:link rel="alternate" hreflang="ur" href="https://ludodethroned.com/global-compendium/ur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ludodethroned.com/global-compendium/hi" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ludodethroned.com/global-compendium/ar" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludodethroned.com/global-compendium/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ludodethroned.com/global-compendium/fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ludodethroned.com/global-compendium/de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ludodethroned.com/global-compendium/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ludodethroned.com/global-compendium/ru" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ludodethroned.com/global-compendium/zh" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ludodethroned.com/global-compendium/ja" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ludodethroned.com/global-compendium/tr" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://ludodethroned.com/global-compendium/fa" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://ludodethroned.com/global-compendium/bn" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ludodethroned.com/global-compendium/id" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ludodethroned.com/global-compendium/vi" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ludodethroned.com/global-compendium/ko" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ludodethroned.com/global-compendium/it" />
+    <xhtml:link rel="alternate" hreflang="ta" href="https://ludodethroned.com/global-compendium/ta" />
+    <xhtml:link rel="alternate" hreflang="te" href="https://ludodethroned.com/global-compendium/te" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludodethroned.com/global-compendium" />
   </url>
 </urlset>

@@ -91,7 +91,7 @@ export const StartHerePage: React.FC = () => {
                   onClick={() => sound.playClick(450)}
                   className="text-[#FC734D] hover:text-[#ff8866] underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FC734D] rounded"
                 >
-                  5 Way
+                  5-Way
                 </Link>{' '}
                 or{' '}
                 <Link
@@ -99,7 +99,7 @@ export const StartHerePage: React.FC = () => {
                   onClick={() => sound.playClick(450)}
                   className="text-[#0297DE] hover:text-[#38bdf8] underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0297DE] rounded"
                 >
-                  4 Way
+                  4-Way (includes 2-Way option)
                 </Link>
                 ).
               </p>
