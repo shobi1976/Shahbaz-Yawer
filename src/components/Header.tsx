@@ -34,18 +34,18 @@ export const Header: React.FC<HeaderProps> = ({
             onClick={() => sound.playClick(500)}
             className="flex items-center gap-2 sm:gap-3 group cursor-pointer shrink min-w-0"
           >
-            <div className="h-8 xs:h-9 sm:h-10 lg:h-11 w-auto aspect-[16/9] flex items-center justify-center shrink-0 transition-transform duration-300 transform group-hover:scale-105">
+            <div className="h-8 xs:h-9 sm:h-10 lg:h-11 aspect-[1829/513] flex items-center justify-center shrink-0 transition-transform duration-300 transform group-hover:scale-105">
               <picture className="w-full h-full flex items-center justify-center">
-                <source srcSet="/assets/aistudio/ludo_dethroned_transparent_fixed_5330ff6c.webp" type="image/webp" />
+                <source srcSet="/assets/aistudio/ludo_logo_orange_pawn.webp" type="image/webp" />
                 <img
-                  src="/assets/aistudio/ludo_dethroned_transparent_fixed_5330ff6c.png"
+                  src="/assets/aistudio/ludo_logo_orange_pawn.png"
                   alt="Ludo Dethroned 5 Way &amp; 4 Way Two Dice Official Strategy Game Logo"
-                  width={320}
-                  height={180}
+                  width={1829}
+                  height={513}
                   decoding="async"
                   fetchPriority="high"
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-contain object-center drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)] group-hover:drop-shadow-[0_0_14px_rgba(2,151,222,0.65)] transition-all duration-300"
+                  className="w-full h-full object-contain object-center drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)] group-hover:drop-shadow-[0_0_14px_rgba(2,151,222,0.75)] transition-all duration-300"
                 />
               </picture>
             </div>

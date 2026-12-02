@@ -16,16 +16,16 @@ export const Footer: React.FC = () => {
         <div className="text-center md:text-left space-y-2">
           <div className="font-['Chakra_Petch'] font-black text-2xl text-white tracking-wider flex flex-wrap items-center justify-center md:justify-start gap-2.5">
             <picture className="shrink-0">
-              <source srcSet="/assets/aistudio/ludo_dethroned_transparent_fixed_5330ff6c.webp" type="image/webp" />
+              <source srcSet="/assets/aistudio/ludo_logo_orange_pawn.webp" type="image/webp" />
               <img
-                src="/assets/aistudio/ludo_dethroned_transparent_fixed_5330ff6c.png"
+                src="/assets/aistudio/ludo_logo_orange_pawn.png"
                 alt="Ludo Dethroned 5 Way &amp; 4 Way Two Dice Brand Emblem"
-                width={192}
-                height={108}
+                width={1829}
+                height={513}
                 loading="lazy"
                 decoding="async"
                 referrerPolicy="no-referrer"
-                className="w-20 h-12 sm:w-24 sm:h-14 object-contain object-center drop-shadow-[0_4px_12px_rgba(0,0,0,0.75)] shrink-0"
+                className="w-32 h-9 sm:w-40 sm:h-11 object-contain object-center drop-shadow-[0_4px_12px_rgba(2,151,222,0.4)] shrink-0"
               />
             </picture>
             <span>LUDO DETHRONED 5 WAY & 4 WAY TWO DICE</span>
