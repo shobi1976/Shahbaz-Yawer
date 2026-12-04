@@ -238,7 +238,7 @@ export const GlobalCompendiumPage: React.FC = () => {
         <div className="relative z-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#05121d]/85 backdrop-blur-sm border border-[#0297DE]/60 text-[#0297DE] text-xs font-mono font-black tracking-widest uppercase mb-3 shadow-xs">
             <Sparkles className="w-3.5 h-3.5 text-[#0297DE]" />
-            <span>PART II • HIGH-STAKES TACTICAL DESIGN</span>
+            <span>PART II • FAST TACTICAL DESIGN</span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-black font-['Chakra_Petch'] text-white uppercase leading-tight">
             {t.part2Title}

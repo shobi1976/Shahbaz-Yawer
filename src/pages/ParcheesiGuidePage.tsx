@@ -15,8 +15,8 @@ export const ParcheesiGuidePage: React.FC = () => {
   return (
     <div className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative z-10">
       <SEO
-        title="2 Dice Parcheesi Rules & Online 5-Player Guide | Ludo Dethroned"
-        description="Play 2-dice Parcheesi online with friends in your browser—no download. Learn how Ludo Dethroned expands classic Pachisi & Parcheesi with 5-Way arenas, stack shields, compulsory captures, and live voice rooms."
+        title="2 Dice Parcheesi Rules & 5-Player Arena Guide | Ludo Dethroned"
+        description="Learn how Ludo Dethroned expands classic Pachisi & Parcheesi with 2-dice mechanics, 5-Way & 4-Way arenas, stack shields, compulsory captures, and live voice room features."
         canonicalPath="/parcheesi-2-dice-rules"
         alternateLinks={PARCHEESI_HREFLANG_LINKS}
       />
@@ -41,11 +41,11 @@ export const ParcheesiGuidePage: React.FC = () => {
           </div>
 
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black font-['Chakra_Petch'] text-white uppercase tracking-tight leading-tight">
-            2 Dice <span className="text-[#FC734D]">Parcheesi Rules</span> &amp; Online Play With Friends
+            2 Dice <span className="text-[#FC734D]">Parcheesi Rules</span> &amp; 5-Player Arena Guide
           </h1>
 
           <p className="text-slate-200 font-medium text-sm sm:text-lg mt-4 leading-relaxed font-['Outfit'] max-w-3xl mx-auto">
-            Born from ancient 16th-century <strong className="text-white">Pachisi</strong> and familiar to fans of classic American <strong className="text-white">Parcheesi</strong> and mobile hits like <strong className="text-white">Parchisi STAR</strong>, <strong className="text-[#FC734D]">Ludo Dethroned 5 Way &amp; 4 Way Two Dice</strong> brings two-dice tactical warfare straight into your browser—no app download required.
+            Born from ancient 16th-century <strong className="text-white">Pachisi</strong> and familiar to fans of classic American <strong className="text-white">Parcheesi</strong> and mobile hits like <strong className="text-white">Parchisi STAR</strong>, <strong className="text-[#FC734D]">Ludo Dethroned 5 Way &amp; 4 Way Two Dice</strong> combines classic race roots with two-dice tactical warfare across 5-player and 4-player arenas.
           </p>
 
           <div className="mt-7 flex flex-wrap items-center justify-center gap-4">
@@ -54,7 +54,7 @@ export const ParcheesiGuidePage: React.FC = () => {
               onClick={() => sound.playClick(500)}
               className="px-6 py-3.5 rounded-2xl bg-[#0297DE] hover:bg-[#0284c7] text-white font-black font-['Chakra_Petch'] text-sm tracking-wider uppercase shadow-[0_0_20px_rgba(2,151,222,0.48)] transition-all inline-flex items-center gap-2"
             >
-              <span>Play 4-Way / 2-Way (2 Dice)</span>
+              <span>Explore 4-Way / 2-Way Arena</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
@@ -62,7 +62,7 @@ export const ParcheesiGuidePage: React.FC = () => {
               onClick={() => sound.playClick(500)}
               className="px-6 py-3.5 rounded-2xl bg-[#FC734D] hover:bg-[#ff8866] text-[#02070A] font-black font-['Chakra_Petch'] text-sm tracking-wider uppercase shadow-[0_0_20px_rgba(252,115,77,0.45)] transition-all inline-flex items-center gap-2"
             >
-              <span>Play 5-Way 5-Player Arena</span>
+              <span>Explore 5-Way 5-Player Arena</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -157,9 +157,9 @@ export const ParcheesiGuidePage: React.FC = () => {
                 <td className="p-4 font-bold text-[#FC734D]">&ldquo;Gul or Pass?&rdquo; choice for Lone Runners on exact total</td>
               </tr>
               <tr>
-                <td className="p-4 font-black text-white">Social &amp; Accessibility</td>
-                <td className="p-4 text-slate-300">App install required</td>
-                <td className="p-4 font-bold text-[#0297DE]">Instant 3D browser play, Voice Chat / Whispers &amp; 20 languages</td>
+                <td className="p-4 font-black text-white">Social &amp; Languages</td>
+                <td className="p-4 text-slate-300">Basic text or limited modes</td>
+                <td className="p-4 font-bold text-[#0297DE]">Voice Chat / Private Whispers &amp; 20 languages</td>
               </tr>
             </tbody>
           </table>
@@ -168,7 +168,7 @@ export const ParcheesiGuidePage: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-mono font-bold text-slate-200">
           <div className="p-3.5 rounded-xl bg-[#05121d]/85 border border-[#0297DE]/30 flex items-center gap-2">
             <CheckCircle2 className="w-4 h-4 text-[#0297DE] shrink-0" />
-            <span>Zero Download — Play by Invite Link</span>
+            <span>Two-Dice Rules &amp; Stack Shields</span>
           </div>
           <div className="p-3.5 rounded-xl bg-[#05121d]/85 border border-[#0297DE]/30 flex items-center gap-2">
             <Users className="w-4 h-4 text-[#FC734D] shrink-0" />

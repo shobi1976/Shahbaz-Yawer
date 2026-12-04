@@ -1,22 +1,32 @@
 import React, { useState } from 'react';
-import { Mail, Globe, Send, MessageSquare, Check } from 'lucide-react';
+import { Mail, Globe, Send, MessageSquare } from 'lucide-react';
 import { SEO } from '../components/SEO';
 import { RelatedPages } from '../components/RelatedPages';
 import { sound } from '../utils/audio';
 
 export const ContactPage: React.FC = () => {
-  const [submitted, setSubmitted] = useState(false);
+  const [emailOpened, setEmailOpened] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
     email: '',
-    subject: 'Rules Clarification',
+    subject: 'Rules Clarification (The 12 Rules)',
     message: ''
   });
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    sound.playLucky7();
-    setSubmitted(true);
+    sound.playClick(520);
+    const mailSubject = `[Ludo Dethroned] ${formData.subject} — ${formData.name || 'Player'}`;
+    const mailBody = [
+      `Name: ${formData.name}`,
+      `Reply Email: ${formData.email}`,
+      `Topic: ${formData.subject}`,
+      '',
+      formData.message
+    ].join('\n');
+    const mailtoUrl = `mailto:support@ludodethroned.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
+    setEmailOpened(true);
+    window.location.href = mailtoUrl;
   };
 
   return (
@@ -104,98 +114,93 @@ export const ContactPage: React.FC = () => {
             <div className="absolute inset-0 bg-gradient-to-br from-[#0297DE]/12 via-transparent to-[#FC734D]/10 pointer-events-none opacity-80" />
             <div className="relative z-10">
               <h2 className="text-xl font-black font-['Chakra_Petch'] text-white uppercase tracking-wider mb-2">
-                Send a Dispatch
+                Email the Team
               </h2>
               <p className="text-xs text-slate-400 font-mono font-bold mb-6">
-                Have a rules question or gameplay proposal? Dispatch directly to the developer team.
+                Fill out the message below to open your email app addressed to{' '}
+                <a href="mailto:support@ludodethroned.com" className="text-[#0297DE] underline hover:text-[#FC734D]">
+                  support@ludodethroned.com
+                </a>.
               </p>
 
-              {submitted ? (
-                <div className="p-8 rounded-2xl bg-[#05121d]/90 backdrop-blur-md border-2 border-[#0297DE] text-center space-y-3 animate-in fade-in duration-300">
-                  <div className="w-12 h-12 rounded-full bg-[#FC734D] text-[#02070A] flex items-center justify-center mx-auto">
-                    <Check className="w-6 h-6" />
-                  </div>
-                  <h3 className="text-lg font-black font-['Chakra_Petch'] text-white uppercase">Dispatch Transmitted</h3>
-                  <p className="text-xs sm:text-sm text-slate-300 font-medium font-['Outfit']">
-                    Thank you! Your inquiry regarding Ludo Dethroned 5 Way & 4 Way Two Dice has been recorded.
-                  </p>
-                  <button
-                    onClick={() => setSubmitted(false)}
-                    className="mt-4 px-4 py-2 rounded-xl bg-[#02070A] hover:bg-[#0297DE] border border-[#0297DE]/50 text-xs font-mono font-black text-white cursor-pointer transition-colors"
-                  >
-                    Send another message
-                  </button>
-                </div>
-              ) : (
-                <form onSubmit={handleSubmit} className="space-y-4">
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-xs font-mono font-black text-slate-200 uppercase tracking-wider mb-1.5">
-                        Your Name
-                      </label>
-                      <input
-                        type="text"
-                        required
-                        value={formData.name}
-                        onChange={e => setFormData({ ...formData, name: e.target.value })}
-                        placeholder="e.g. Commander Alpha"
-                        className="w-full px-4 py-2.5 rounded-xl bg-[#05121d]/85 backdrop-blur-sm border border-[#0297DE]/35 text-slate-100 font-bold text-sm focus:outline-none focus:border-[#0297DE] font-mono transition-colors"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-xs font-mono font-black text-slate-200 uppercase tracking-wider mb-1.5">
-                        Email Address
-                      </label>
-                      <input
-                        type="email"
-                        required
-                        value={formData.email}
-                        onChange={e => setFormData({ ...formData, email: e.target.value })}
-                        placeholder="commander@domain.com"
-                        className="w-full px-4 py-2.5 rounded-xl bg-[#05121d]/85 backdrop-blur-sm border border-[#0297DE]/35 text-slate-100 font-bold text-sm focus:outline-none focus:border-[#0297DE] font-mono transition-colors"
-                      />
-                    </div>
-                  </div>
-
+              <form onSubmit={handleSubmit} className="space-y-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-xs font-mono font-black text-slate-200 uppercase tracking-wider mb-1.5">
-                      Subject
+                      Your Name
                     </label>
-                    <select
-                      value={formData.subject}
-                      onChange={e => setFormData({ ...formData, subject: e.target.value })}
-                      className="w-full px-4 py-2.5 rounded-xl bg-[#05121d]/85 backdrop-blur-sm border border-[#0297DE]/35 text-slate-100 font-bold text-sm focus:outline-none focus:border-[#0297DE] font-mono transition-colors"
-                    >
-                      <option>Rules Clarification (The 12 Rules)</option>
-                      <option>Missed Capture Penalty Inquiry</option>
-                      <option>Tournament Room & Matchmaking</option>
-                      <option>General Feedback / Suggestion</option>
-                    </select>
-                  </div>
-
-                  <div>
-                    <label className="block text-xs font-mono font-black text-slate-200 uppercase tracking-wider mb-1.5">
-                      Your Message
-                    </label>
-                    <textarea
+                    <input
+                      type="text"
                       required
-                      rows={4}
-                      value={formData.message}
-                      onChange={e => setFormData({ ...formData, message: e.target.value })}
-                      placeholder="Enter your rule inquiry or gameplay feedback..."
-                      className="w-full px-4 py-2.5 rounded-xl bg-[#05121d]/85 backdrop-blur-sm border border-[#0297DE]/35 text-slate-100 font-medium text-sm focus:outline-none focus:border-[#0297DE] font-['Outfit'] transition-colors resize-none"
+                      value={formData.name}
+                      onChange={e => setFormData({ ...formData, name: e.target.value })}
+                      placeholder="e.g. Commander Alpha"
+                      className="w-full px-4 py-2.5 rounded-xl bg-[#05121d]/85 backdrop-blur-sm border border-[#0297DE]/35 text-slate-100 font-bold text-sm focus:outline-none focus:border-[#0297DE] font-mono transition-colors"
                     />
                   </div>
+                  <div>
+                    <label className="block text-xs font-mono font-black text-slate-200 uppercase tracking-wider mb-1.5">
+                      Email Address
+                    </label>
+                    <input
+                      type="email"
+                      required
+                      value={formData.email}
+                      onChange={e => setFormData({ ...formData, email: e.target.value })}
+                      placeholder="commander@domain.com"
+                      className="w-full px-4 py-2.5 rounded-xl bg-[#05121d]/85 backdrop-blur-sm border border-[#0297DE]/35 text-slate-100 font-bold text-sm focus:outline-none focus:border-[#0297DE] font-mono transition-colors"
+                    />
+                  </div>
+                </div>
 
-                  <button
-                    type="submit"
-                    className="w-full py-3 rounded-2xl bg-[#FC734D] hover:bg-[#ff8866] text-[#02070A] font-black font-['Chakra_Petch'] text-sm tracking-wider uppercase shadow-[0_0_20px_rgba(252,115,77,0.48)] transition-all cursor-pointer flex items-center justify-center gap-2"
+                <div>
+                  <label className="block text-xs font-mono font-black text-slate-200 uppercase tracking-wider mb-1.5">
+                    Subject
+                  </label>
+                  <select
+                    value={formData.subject}
+                    onChange={e => setFormData({ ...formData, subject: e.target.value })}
+                    className="w-full px-4 py-2.5 rounded-xl bg-[#05121d]/85 backdrop-blur-sm border border-[#0297DE]/35 text-slate-100 font-bold text-sm focus:outline-none focus:border-[#0297DE] font-mono transition-colors"
                   >
-                    <Send className="w-4 h-4" />
-                    <span>Transmit Dispatch</span>
-                  </button>
-                </form>
-              )}
+                    <option>Rules Clarification (The 12 Rules)</option>
+                    <option>Missed Capture Penalty Inquiry</option>
+                    <option>Tournament Room & Matchmaking</option>
+                    <option>General Feedback / Suggestion</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label className="block text-xs font-mono font-black text-slate-200 uppercase tracking-wider mb-1.5">
+                    Your Message
+                  </label>
+                  <textarea
+                    required
+                    rows={4}
+                    value={formData.message}
+                    onChange={e => setFormData({ ...formData, message: e.target.value })}
+                    placeholder="Enter your rule inquiry or gameplay feedback..."
+                    className="w-full px-4 py-2.5 rounded-xl bg-[#05121d]/85 backdrop-blur-sm border border-[#0297DE]/35 text-slate-100 font-medium text-sm focus:outline-none focus:border-[#0297DE] font-['Outfit'] transition-colors resize-none"
+                  />
+                </div>
+
+                <button
+                  type="submit"
+                  className="w-full py-3 rounded-2xl bg-[#FC734D] hover:bg-[#ff8866] text-[#02070A] font-black font-['Chakra_Petch'] text-sm tracking-wider uppercase shadow-[0_0_20px_rgba(252,115,77,0.48)] transition-all cursor-pointer flex items-center justify-center gap-2"
+                >
+                  <Send className="w-4 h-4" />
+                  <span>Open Email Draft to support@ludodethroned.com</span>
+                </button>
+
+                {emailOpened && (
+                  <div className="p-4 rounded-xl bg-[#05121d]/90 border border-[#0297DE]/60 text-xs text-slate-200 font-['Outfit'] leading-relaxed">
+                    Your default email app should open with this draft addressed to{' '}
+                    <a href="mailto:support@ludodethroned.com" className="text-[#FC734D] font-bold underline">
+                      support@ludodethroned.com
+                    </a>. If it did not open automatically, please email{' '}
+                    <strong className="text-white font-mono">support@ludodethroned.com</strong> directly—this website does not send or store form messages on a server.
+                  </div>
+                )}
+              </form>
             </div>
           </div>
         </div>

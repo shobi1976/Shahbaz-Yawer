@@ -139,7 +139,7 @@ export const RuleModal: React.FC<RuleModalProps> = ({ rule, onClose }) => {
         <div className="p-5 rounded-2xl bg-[#05121d]/80 backdrop-blur-md border border-[#0297DE]/35 mb-6">
           <div className="text-xs font-mono font-black uppercase text-white mb-3 flex items-center gap-2">
             <Flame className="w-4 h-4 text-[#FC734D]" />
-            <span>Interactive Mechanic Sandbox</span>
+            <span>Interactive Mechanic Sandbox (Demo Only)</span>
           </div>
 
           {rule.id === 9 && (
@@ -163,7 +163,9 @@ export const RuleModal: React.FC<RuleModalProps> = ({ rule, onClose }) => {
 
           {rule.id === 10 && (
             <div className="space-y-3">
-              <p className="text-xs text-slate-300 font-bold">Choose two dice numbers before match (6 and 6 not allowed):</p>
+              <p className="text-xs text-slate-300 font-mono font-bold">
+                DEMO SIMULATION: Preview choosing two dice numbers (6 and 6 not allowed; in-game this is optional, cools down for 4 normal rolls, then unlocks once per match via Ad):
+              </p>
               <div className="flex flex-wrap items-center gap-3">
                 <select
                   value={wishDice1}
@@ -193,11 +195,11 @@ export const RuleModal: React.FC<RuleModalProps> = ({ rule, onClose }) => {
                   onClick={() => {
                     if (wishDice1 === 6 && wishDice2 === 6) {
                       sound.playAntiLeaderAlert();
-                      setWishMessage('⚠️ NOT ALLOWED: You cannot choose 6 and 6 (Rule 10). Please choose another combination.');
+                      setWishMessage('⚠️ NOT ALLOWED (Demo): You cannot choose 6 and 6 (Rule 10). Please choose another combination.');
                     } else {
                       sound.playLucky7();
                       const isSeven = wishDice1 + wishDice2 === 7;
-                      setWishMessage(`✨ Wish Roll Activated: Rolled [${wishDice1}, ${wishDice2}]!${isSeven ? ' (Total 7 triggers Lucky 7 when open track is clear!)' : ''}`);
+                      setWishMessage(`✨ Demo Preview: Simulated Lucky Wish [${wishDice1}, ${wishDice2}]!${isSeven ? ' (Total 7 triggers Lucky 7 when open track is clear!)' : ''} In-game cooldown is 4 normal rolls + Ad.`);
                     }
                   }}
                   className={`px-4 py-2 rounded-xl font-mono font-black text-xs flex items-center gap-1.5 cursor-pointer transition-all ${
@@ -206,7 +208,7 @@ export const RuleModal: React.FC<RuleModalProps> = ({ rule, onClose }) => {
                       : 'bg-[#FC734D] hover:bg-[#ff8866] text-[#02070A] shadow-sm'
                   }`}
                 >
-                  <Wand2 className="w-3.5 h-3.5" /> Cast Wish [{wishDice1}, {wishDice2}]
+                  <Wand2 className="w-3.5 h-3.5" /> Simulate Wish (Demo) [{wishDice1}, {wishDice2}]
                 </button>
               </div>
 

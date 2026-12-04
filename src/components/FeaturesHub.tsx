@@ -276,10 +276,10 @@ export const FeaturesHub: React.FC = () => {
             <div className="absolute inset-0 bg-gradient-to-br from-[#0297DE]/12 via-transparent to-[#FC734D]/10 pointer-events-none opacity-85" />
             <div className="relative z-10 max-w-2xl">
               <h3 className="text-3xl font-black font-['Chakra_Petch'] text-white mb-2">
-                Private 5 Way &amp; 4 Way Lounges (Demo Setup)
+                Private 5 Way &amp; 4 Way Lounges (Demo Preview Only)
               </h3>
               <p className="text-slate-300 font-medium text-sm mb-6 leading-relaxed">
-                Room setup preview for friends and family across 5-Way (5 players, 64 outer squares / 70 total steps) and 4-Way (4 players + 2-Way option, 52 outer squares / 57 total steps). Configure optional turn timers (60s, 90s, 120s, or Off), Whisper Visibility, and Capture Warnings.
+                Local preview of room passcodes for 5-Way (5 players, 64 outer squares / 70 total steps) and 4-Way (4 players + 2-Way option, 52 outer squares / 57 total steps). This showcase button does not create a live server room—live rooms are created inside the game build.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center gap-3 mb-6">
@@ -305,7 +305,7 @@ export const FeaturesHub: React.FC = () => {
               {roomCreated && (
                 <div className="p-4 rounded-xl bg-[#05121d]/85 backdrop-blur-md border border-[#0297DE]/60 text-slate-100 font-mono font-bold text-xs flex items-center gap-2">
                   <Check className="w-4 h-4 text-[#0297DE]" />
-                  <span>Room <strong className="text-[#FC734D]">#{roomPasscode}</strong> demo code ready! Includes Lobby Chat &amp; Voice Bar + Whisper Controls.</span>
+                  <span>Demo preview only: sample code <strong className="text-[#FC734D]">#{roomPasscode}</strong> generated locally (does not open a live multiplayer room).</span>
                 </div>
               )}
             </div>
@@ -340,7 +340,7 @@ export const FeaturesHub: React.FC = () => {
             </div>
             <div className="p-4 rounded-xl bg-[#05121d]/80 hover:bg-[#05121d] backdrop-blur-sm border border-[#0297DE]/30 transition-colors">
               <div className="text-xs font-mono text-[#FC734D] font-black mb-1">STAGE 2: SEMI-FINALS</div>
-              <div className="text-sm font-black text-white">High Stakes Elimination</div>
+              <div className="text-sm font-black text-white">Knockout Elimination</div>
               <div className="text-xs text-slate-400 font-medium mt-1">First to home path wins</div>
             </div>
             <div className="p-4 rounded-xl bg-[#05121d]/80 hover:bg-[#05121d] backdrop-blur-sm border border-[#0297DE]/30 transition-colors">

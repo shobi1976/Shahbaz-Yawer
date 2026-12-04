@@ -74,7 +74,7 @@ export const ESSAY_TRANSLATIONS: Record<string, EssayTranslation> = {
   // English (Default)
   en: {
     part1Title: "Part I: Not Fiction, But Bare Human Instinct: \"Don't Let the Winner Win the Match\"",
-    part1Subtitle: "A Ruthless Comparative Critique, Philosophy, and Canonical Rulebook of Ludo Dethroned 5 Way & 4 Way Two Dice vs Conventional Ludo (Ludo King, etc.)",
+    part1Subtitle: "A Ruthless Comparative Critique, Philosophy, and Canonical Rulebook of Ludo Dethroned 5 Way & 4 Way Two Dice vs Conventional Ludo",
     part1Body1: "People say that Ludo is just a children's board game; colored tokens, a square cardboard grid, and a tiny six-sided die. I say that is a barefaced lie. You have never truly understood human nature until you have watched someone gleefully dethrone their own brother or closest friend across a gaming board.",
     part1Body2: "Conventional Ludo—which modern mobile players tap idly on their screens—is an opiate spectacle. Four corners, four meek players sitting opposite one another, hands outstretched to blind fortune: 'Oh fate, grant me a six!' If a six appears, a token inches forward; if not, they swat flies in boredom. If three consecutive sixes land, the arbiter rules: 'Your third six is forfeited!' That was not a strategic contest; it was a dirge for human helplessness before destiny.",
     part1Body3: "Ludo Dethroned 5 Way & 4 Way Two Dice is not merely a game; it is an unvarnished marketplace of human instinct. Here, two fierce battlegrounds unite: the 5-Way warzone (5 players) and the 4-Way arena (4 players, featuring a built-in 2-Way 1v1 option inside 4-Way). Passive symmetry is shattered, and our foundational law stands supreme: DON'T LET THE WINNER WIN THE MATCH!",
@@ -111,7 +111,7 @@ export const ESSAY_TRANSLATIONS: Record<string, EssayTranslation> = {
     ],
     tableHeaders: {
       feature: "Feature",
-      classic: "Traditional Ludo (Ludo King, etc.)",
+      classic: "Traditional Ludo",
       dethroned: "Ludo Dethroned 5-Way & 4-Way (2-Way Option)",
       commentary: "Philosophical Critique"
     },
@@ -142,9 +142,9 @@ export const ESSAY_TRANSLATIONS: Record<string, EssayTranslation> = {
   // Roman Urdu (Complete Literary Edition)
   ur: {
     part1Title: "Hissa Awwal: Afsana Nahi, Insaan Ki Khuli Fitri Jibillat: \"Jeetne Wale Ko Match Mat Jeetne Do\"",
-    part1Subtitle: "Rawayati Ludo (Ludo King Waghera) Ka Bebaak Taqabuli Jaiza, Falsafa, Aur Tafseeli Qawaneen",
+    part1Subtitle: "Rawayati Ludo Ka Bebaak Taqabuli Jaiza, Falsafa, Aur Tafseeli Qawaneen",
     part1Body1: "Log kehte hain ke Ludo mehez bachon ka khel hai; rangeen gotiyan, lakri ya gattay ka chaukor takhta, aur aik nanha sa daana jis ke chhe chehre hain. Main kehta hoon, yeh safaid jhoot hai. Tum ne insaan ko tab tak pehchana hi nahi jab tak tum ne usay takhta-e-bisaat par apne hi bhai, apne hi yaar ko dethrone karte nahi dekha.",
-    part1Body2: "Rawayati Ludo — jise aaj kal ke log mobile mein 'Ludo King' keh kar ungliyan ragarte hain — aik afyooni tamasha hai. Chaar khane, aik doosre ke aamne saamne baithe chaar miskeen, qismat ke aage haath phailaye daana phenkte hain: \"Ya qismat, chhakka de de!\" Agar chhakka aa gaya to goti sarak gayi, na aaya to baithe makhiyan maar rahe hain. Teen chhakke aa gaye to faisla suna diya: \"Tumhara teesra chhakka zabt!\" Yeh Ludo nahi tha, yeh taqdeer ke aage insaan ki bebasi ka matam tha.",
+    part1Body2: "Rawayati Ludo — jise aaj kal ke log mobile par ungliyan ragar kar khelte hain — aik afyooni tamasha hai. Chaar khane, aik doosre ke aamne saamne baithe chaar miskeen, qismat ke aage haath phailaye daana phenkte hain: \"Ya qismat, chhakka de de!\" Agar chhakka aa gaya to goti sarak gayi, na aaya to baithe makhiyan maar rahe hain. Teen chhakke aa gaye to faisla suna diya: \"Tumhara teesra chhakka zabt!\" Yeh Ludo nahi tha, yeh taqdeer ke aage insaan ki bebasi ka matam tha.",
     part1Body3: "Lekin \"Ludo Dethroned 5 Way & 4 Way Two Dice\"? Yeh do zabardast games par mushtamil maidan hai — 5-Way (5 khilari) aur 4-Way (4 khilari, jis ke andar 2-Way 1v1 option bhi shamil hai). Chaukor qaid toot chuki hai, aur bunyadi qanoon aik hi hai: \"DON'T LET THE WINNER WIN THE MATCH\" — Jeetne wale ko match mat jeetne do!",
     part1Body4: "Suno! Maidan mein sab se bara nishana woh banta hai jo sab se pehle kamyabi ki manzil par charhne ki koshish karta hai. Jaise hi koi ~75%–80% progress par pohanchta hai aur us ki 2+ gotiyan aage barh rahi hoti hain, baqi khilari — jo kuch lamhe pehle aik doosre ke hareef the — arzi taur par muttahid ho jate hain: \"Is leader ko roko aur kheench kar wapas base bhejo!\"",
     part2Title: "Hissa Dom: Rawayati Games Ki Boriyat Aur Ludo Dethroned Ka T20 Inqilaab",
@@ -180,7 +180,7 @@ export const ESSAY_TRANSLATIONS: Record<string, EssayTranslation> = {
     ],
     tableHeaders: {
       feature: "Khusoosiyat",
-      classic: "Rawayati Ludo (Ludo King Waghera)",
+      classic: "Rawayati Ludo",
       dethroned: "Ludo Dethroned 5-Way & 4-Way (2-Way Option)",
       commentary: "Bebaak Tabsara"
     },
@@ -211,7 +211,7 @@ export const ESSAY_TRANSLATIONS: Record<string, EssayTranslation> = {
   // Hindi
   hi: {
     part1Title: "भाग I: कोरी कल्पना नहीं, नग्न मानव प्रवृत्ति: \"विजेता को मैच मत जीतने दो\"",
-    part1Subtitle: "पारंपरिक लूडो (Ludo King आदि) की बेबाक तुलना, दर्शन और लूडो डीथ्रोन्ड के विस्तृत 12 नियम",
+    part1Subtitle: "पारंपरिक लूडो की बेबाक तुलना, दर्शन और लूडो डीथ्रोन्ड के विस्तृत 12 नियम",
     part1Body1: "लोग कहते हैं कि लूडो केवल बच्चों का खेल है; गत्ते का चौकोर तख्ता, रंग-बिरंगी गोटियां और एक छोटा छह चेहरों वाला पासा। मैं कहता हूं, यह सफेद झूठ है। आपने इंसान को तब तक नहीं पहचाना जब तक आपने उसे बिसात पर अपने ही सगे यार को डीथ्रोन करते नहीं देखा।",
     part1Body2: "पारंपरिक लूडो एक अफीमी तमाशा है। चार कोने, आमने-सामने बैठे चार लाचार खिलाड़ी, भाग्य के आगे हाथ फैलाए: 'हे किस्मत, एक छक्का दे दे!' तीन छक्के आए तो बारी जब्त! यह खेल नहीं, लाचारी का मातम था।",
     part1Body3: "लेकिन 'लूडो डीथ्रोन्ड 5 वे और 4 वे'? यह दो रोमांचक खेल हैं — 5-Way (5 खिलाड़ी) और 4-Way (4 खिलाड़ी, जिसके भीतर 2-Way 1v1 विकल्प भी है)। हमारा सिद्धांत एक है: DON'T LET THE WINNER WIN THE MATCH — जीतने वाले को मैच मत जीतने दो!",

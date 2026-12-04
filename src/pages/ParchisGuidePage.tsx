@@ -15,8 +15,8 @@ export const ParchisGuidePage: React.FC = () => {
   return (
     <div className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative z-10">
       <SEO
-        title="Jugar Parchís Online con Dos Dados (4 y 5 Jugadores) | Ludo Dethroned 3D"
-        description="Juega Parchís 3D online con amigos en el navegador sin descargar nada. Descubre las reglas de dos dados, comer ficha obligatoria, barreras de fichas, opción de 5 jugadores y salas de voz."
+        title="Reglas de Parchís con Dos Dados (4 y 5 Jugadores) | Ludo Dethroned 3D"
+        description="Descubre las reglas de dos dados de Ludo Dethroned basadas en el Parchís clásico: comer ficha obligatoria, barreras de fichas, opción de 5 jugadores y salas de voz."
         canonicalPath="/parchis-online-dos-dados"
         htmlLang="es"
         alternateLinks={PARCHIS_HREFLANG_LINKS}
@@ -42,11 +42,11 @@ export const ParchisGuidePage: React.FC = () => {
           </div>
 
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black font-['Chakra_Petch'] text-white uppercase tracking-tight leading-tight">
-            Parchís Online con <span className="text-[#FC734D]">Dos Dados</span> en 3D (4 y 5 Jugadores)
+            Reglas de Parchís con <span className="text-[#FC734D]">Dos Dados</span> en 3D (4 y 5 Jugadores)
           </h1>
 
           <p className="text-slate-200 font-medium text-sm sm:text-lg mt-4 leading-relaxed font-['Outfit'] max-w-3xl mx-auto">
-            Si te encanta jugar <strong className="text-white">Parchís</strong> en España o Latinoamérica —o aplicaciones móviles como <strong className="text-white">Parchisi STAR</strong>—, en <strong className="text-[#FC734D]">Ludo Dethroned 5 Way &amp; 4 Way Two Dice</strong> juegas directo desde el navegador con dados 3D, fichas 3D, capturas obligatorias, barreras reales y hasta <strong className="text-white">5 jugadores</strong> en el mismo tablero.
+            Si te encanta jugar <strong className="text-white">Parchís</strong> en España o Latinoamérica —o aplicaciones móviles como <strong className="text-white">Parchisi STAR</strong>—, <strong className="text-[#FC734D]">Ludo Dethroned 5 Way &amp; 4 Way Two Dice</strong> reúne reglas de dos dados, capturas obligatorias, barreras reales y hasta <strong className="text-white">5 jugadores</strong> en el mismo tablero.
           </p>
 
           <div className="mt-7 flex flex-wrap items-center justify-center gap-4">
@@ -55,7 +55,7 @@ export const ParchisGuidePage: React.FC = () => {
               onClick={() => sound.playClick(500)}
               className="px-6 py-3.5 rounded-2xl bg-[#0297DE] hover:bg-[#0284c7] text-white font-black font-['Chakra_Petch'] text-sm tracking-wider uppercase shadow-[0_0_20px_rgba(2,151,222,0.48)] transition-all inline-flex items-center gap-2"
             >
-              <span>Jugar 4-Way / 1v1 (2 Dados)</span>
+              <span>Ver Arena 4-Way / 1v1</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
@@ -63,7 +63,7 @@ export const ParchisGuidePage: React.FC = () => {
               onClick={() => sound.playClick(500)}
               className="px-6 py-3.5 rounded-2xl bg-[#FC734D] hover:bg-[#ff8866] text-[#02070A] font-black font-['Chakra_Petch'] text-sm tracking-wider uppercase shadow-[0_0_20px_rgba(252,115,77,0.45)] transition-all inline-flex items-center gap-2"
             >
-              <span>Jugar 5-Way (5 Jugadores)</span>
+              <span>Ver Arena 5-Way (5 Jugadores)</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -158,9 +158,9 @@ export const ParchisGuidePage: React.FC = () => {
                 <td className="p-4 font-bold text-[#FC734D]">Decisión &ldquo;Gul or Pass?&rdquo; para frenar o rematar al líder</td>
               </tr>
               <tr>
-                <td className="p-4 font-black text-white">Acceso y Idioma</td>
-                <td className="p-4 text-slate-300">Requiere instalar APK/App</td>
-                <td className="p-4 font-bold text-[#0297DE]">Juego 3D instantáneo sin descargas y 20 idiomas</td>
+                <td className="p-4 font-black text-white">Voz e Idiomas</td>
+                <td className="p-4 text-slate-300">Chat limitado</td>
+                <td className="p-4 font-bold text-[#0297DE]">Voz WebRTC, Susurros Privados y 20 idiomas</td>
               </tr>
             </tbody>
           </table>
@@ -169,7 +169,7 @@ export const ParchisGuidePage: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-mono font-bold text-slate-200">
           <div className="p-3.5 rounded-xl bg-[#05121d]/85 border border-[#0297DE]/30 flex items-center gap-2">
             <CheckCircle2 className="w-4 h-4 text-[#0297DE] shrink-0" />
-            <span>Sin Descargas — Juega con Enlace de Sala</span>
+            <span>Reglas de Dos Dados y Barreras</span>
           </div>
           <div className="p-3.5 rounded-xl bg-[#05121d]/85 border border-[#0297DE]/30 flex items-center gap-2">
             <Users className="w-4 h-4 text-[#FC734D] shrink-0" />

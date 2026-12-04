@@ -8,7 +8,7 @@ export const PrivacyPage: React.FC = () => {
     <div className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative z-10">
       <SEO
         title="Privacy Policy | Ludo Dethroned 5 Way & 4 Way Two Dice — 3D Ludo-style strategy game"
-        description="Official Privacy Policy for Ludo Dethroned 5 Way & 4 Way Two Dice, a 3D Ludo-style strategy game. Browser-based gameplay with no account requirements, zero tracking, and transparent data practices."
+        description="Official Privacy Policy for Ludo Dethroned 5 Way & 4 Way Two Dice. Covers browser localStorage keys, cookies, microphone and voice notes, chat, and advertisements."
         canonicalPath="/privacy"
       />
 
@@ -30,7 +30,7 @@ export const PrivacyPage: React.FC = () => {
           </p>
 
           <p className="text-slate-300 font-medium text-sm sm:text-base mt-2 leading-relaxed font-['Outfit'] max-w-3xl mx-auto">
-            Our commitment to player privacy, transparent data practices, and zero-tracking tabletop recreation.
+            Transparent data practices covering browser storage, cookies, voice notes, chat, and advertisements.
           </p>
         </div>
       </div>
@@ -47,38 +47,70 @@ export const PrivacyPage: React.FC = () => {
               </h2>
             </div>
             <span className="text-xs font-mono font-bold text-slate-400">
-              Updated: October 2026
+              Updated: December 2026
             </span>
           </div>
 
           <div className="relative z-10 p-5 rounded-2xl bg-[#05121d]/85 backdrop-blur-sm border border-[#0297DE]/55 text-slate-100 font-mono font-bold text-sm leading-relaxed">
-            Ludo Dethroned 5 Way & 4 Way Two Dice operates directly in your browser. We do not require account registration, passwords, or personal tracking.
+            Ludo Dethroned 5 Way &amp; 4 Way Two Dice does not require account registration on this website. Below is an accurate summary of what browser storage, cookies, audio/chat permissions, and ads apply across this site and the games.
           </div>
 
           <div className="relative z-10 space-y-4 text-xs sm:text-sm text-slate-300 font-medium font-['Outfit'] leading-relaxed">
             <h3 className="text-base font-black text-white font-['Chakra_Petch'] uppercase mt-6">
-              1. Information Collection & Client-Side Architecture
+              1. Local Storage (`localStorage`) &amp; Session State
             </h3>
             <p>
-              When you play Ludo Dethroned 5 Way & 4 Way Two Dice, the game state, dice rolls, audio preferences, and settings are handled directly inside your client browser. We do not maintain user profile databases, nor do we sell or monetize personal browsing history.
+              This website writes only two keys to your browser&apos;s <span className="font-mono text-white">localStorage</span>:
+            </p>
+            <ul className="list-disc pl-5 space-y-1.5 text-slate-200">
+              <li>
+                <span className="font-mono text-[#FC734D]">tutorial_seen</span>: remembers whether the first-visit How to Play modal has already been displayed.
+              </li>
+              <li>
+                <span className="font-mono text-[#FC734D]">five_key_rules_dismissed</span>: remembers whether you dismissed the &ldquo;Five rules to know before you play&rdquo; card.
+              </li>
+            </ul>
+            <p>
+              Audio mute state on this website is held in browser memory for the current page session only—it is not saved to <span className="font-mono text-white">localStorage</span> or cookies and resets when you reload.
             </p>
 
             <h3 className="text-base font-black text-white font-['Chakra_Petch'] uppercase mt-6">
-              2. Cookies & Local Storage
+              2. Cookies &amp; Embedded Video
             </h3>
             <p>
-              We only use browser local storage or session memory for gameplay functionality—such as remembering if audio is muted or tracking current match room state. No tracking cookies are used to follow your activity across external third-party sites.
+              This website itself does not set first-party login, analytics, or advertising cookies. If you choose to click play on an embedded YouTube guide card, the player loads from YouTube&apos;s privacy-enhanced domain (<span className="font-mono text-white">youtube-nocookie.com</span>), which is subject to Google/YouTube&apos;s privacy terms once played.
             </p>
 
             <h3 className="text-base font-black text-white font-['Chakra_Petch'] uppercase mt-6">
-              3. Terms of Use & Fair Play
+              3. Microphone, Voice Notes &amp; Private Whispers
+            </h3>
+            <p>
+              This informational website does not record microphone audio. Inside the 5-Way and 4-Way game builds themselves, live WebRTC voice rooms (5-Way) and Adaptive WAV voice notes / Private Voice Whispers (4-Way, up to 6.5s) request your browser&apos;s microphone permission only when you press to speak or record, and relay audio purely for live match participants—not for permanent server archiving.
+            </p>
+
+            <h3 className="text-base font-black text-white font-['Chakra_Petch'] uppercase mt-6">
+              4. Chat &amp; Table Reactions
+            </h3>
+            <p>
+              In-game lobby and match chat, quick banter, emoji reactions, and Private Whispers (using Hidden or Transparent host visibility with automated profanity masking) operate strictly for active match tables. This website does not host a persistent chat server or store chat history.
+            </p>
+
+            <h3 className="text-base font-black text-white font-['Chakra_Petch'] uppercase mt-6">
+              5. Advertisements
+            </h3>
+            <p>
+              No advertisements are currently displayed on <span className="font-mono text-white">ludodethroned.com</span>. Optional Rewarded Ads described in the game rules (1x Save Token Shield in Local/VS Bot, 2x Match 4+ Capture Penalty Saves, and 1x Lucky Wish after its 4-roll cooldown) apply inside the game client or only if rewarded ads are integrated later, in which case this notice will be updated with provider details.
+            </p>
+
+            <h3 className="text-base font-black text-white font-['Chakra_Petch'] uppercase mt-6">
+              6. Terms of Use &amp; Fair Play
             </h3>
             <p className="p-4 italic bg-[#05121d]/85 backdrop-blur-sm border border-[#FC734D]/45 rounded-xl text-white font-bold">
-              Ludo Dethroned 5 Way & 4 Way Two Dice is provided for tabletop recreation and fair competitive strategy. The game is governed by the 12 canonical rules confirmed by the game's creator. Fair play rules apply. No real-money gambling.
+              Ludo Dethroned 5 Way &amp; 4 Way Two Dice is provided for tabletop recreation and fair competitive strategy. The game is governed by the 12 canonical rules confirmed by the game&apos;s creator. Fair play rules apply. No real-money gambling.
             </p>
 
             <h3 className="text-base font-black text-white font-['Chakra_Petch'] uppercase mt-6">
-              4. Inquiries & Contact
+              7. Inquiries &amp; Contact
             </h3>
             <p>
               If you have any questions about this Privacy Policy or the rules of the game, visit{' '}

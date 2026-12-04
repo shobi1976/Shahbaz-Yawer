@@ -16,7 +16,7 @@ export const HowToPlayPage: React.FC<HowToPlayPageProps> = ({ onOpenTutorial }) 
   return (
     <div className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative z-10">
       <SEO
-        title="How to Play Ludo Dethroned 5 Way & 4 Way Two Dice | Official 13-Guide Playbook"
+        title="How to Play Ludo Dethroned 5 Way & 4 Way Two Dice | Official 18-Card Playbook (5 Steps & 13 Guides)"
         description="Learn how to play Ludo Dethroned 5 Way & 4 Way (including 2-Way Green vs Blue inside 4-Way) with our 18-card (5-step + 13-guide) walkthrough in English and Roman Urdu: Double-Tap Sprint, 3-case Full-Roll Guard, sequential captures, Gul or Pass?, Lucky 7, and 4-roll Lucky Wish."
         canonicalPath="/how-to-play"
       />

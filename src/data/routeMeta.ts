@@ -51,7 +51,7 @@ export const CANONICAL_ROUTES_META: readonly RouteSeoMeta[] = [
   },
   {
     path: '/how-to-play',
-    title: 'How to Play Ludo Dethroned 5 Way & 4 Way Two Dice | Official 13-Guide Playbook',
+    title: 'How to Play Ludo Dethroned 5 Way & 4 Way Two Dice | Official 18-Card Playbook (5 Steps & 13 Guides)',
     description:
       'Learn how to play Ludo Dethroned 5 Way & 4 Way (including 2-Way Green vs Blue inside 4-Way) with our 18-card (5-step + 13-guide) walkthrough in English and Roman Urdu: Double-Tap Sprint, 3-case Full-Roll Guard, sequential captures, Gul or Pass?, Lucky 7, and 4-roll Lucky Wish.',
     canonicalPath: '/how-to-play',
@@ -103,9 +103,9 @@ export const CANONICAL_ROUTES_META: readonly RouteSeoMeta[] = [
   },
   {
     path: '/parcheesi-2-dice-rules',
-    title: '2 Dice Parcheesi Rules & Online 5-Player Guide | Ludo Dethroned',
+    title: '2 Dice Parcheesi Rules & 5-Player Arena Guide | Ludo Dethroned',
     description:
-      'Play 2-dice Parcheesi online with friends in your browser—no download. Learn how Ludo Dethroned expands classic Pachisi & Parcheesi with 5-Way arenas, stack shields, compulsory captures, and live voice rooms.',
+      'Learn how Ludo Dethroned expands classic Pachisi & Parcheesi with 2-dice mechanics, 5-Way & 4-Way arenas, stack shields, compulsory captures, and live voice room features.',
     canonicalPath: '/parcheesi-2-dice-rules',
     htmlLang: 'en',
     dir: 'ltr',
@@ -113,9 +113,9 @@ export const CANONICAL_ROUTES_META: readonly RouteSeoMeta[] = [
   },
   {
     path: '/parchis-online-dos-dados',
-    title: 'Jugar Parchís Online con Dos Dados (4 y 5 Jugadores) | Ludo Dethroned 3D',
+    title: 'Reglas de Parchís con Dos Dados (4 y 5 Jugadores) | Ludo Dethroned 3D',
     description:
-      'Juega Parchís 3D online con amigos en el navegador sin descargar nada. Descubre las reglas de dos dados, comer ficha obligatoria, barreras de fichas, opción de 5 jugadores y salas de voz.',
+      'Descubre las reglas de dos dados de Ludo Dethroned basadas en el Parchís clásico: comer ficha obligatoria, barreras de fichas, opción de 5 jugadores y salas de voz.',
     canonicalPath: '/parchis-online-dos-dados',
     htmlLang: 'es',
     dir: 'ltr',
@@ -125,7 +125,7 @@ export const CANONICAL_ROUTES_META: readonly RouteSeoMeta[] = [
     path: '/privacy',
     title: 'Privacy Policy | Ludo Dethroned 5 Way & 4 Way Two Dice — 3D Ludo-style strategy game',
     description:
-      'Official Privacy Policy for Ludo Dethroned 5 Way & 4 Way Two Dice, a 3D Ludo-style strategy game. Browser-based gameplay with no account requirements, zero tracking, and transparent data practices.',
+      'Official Privacy Policy for Ludo Dethroned 5 Way & 4 Way Two Dice. Covers browser localStorage keys, cookies, microphone and voice notes, chat, and advertisements.',
     canonicalPath: '/privacy',
   },
 ];
